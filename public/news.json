@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-11-28T23:43:08.280Z",
+  "updatedAt": "2026-11-29T07:35:31.266Z",
   "articles": [
+    {
+      "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
+      "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
+      "published": "2026-11-29T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 November 28 – Apollo 17 VIP Site Anaglyph",
       "link": "https://science.nasa.gov/image-article/apod-2026-november-28-apollo-17-vip-site-anaglyph/",
@@ -88,14 +96,6 @@
       "published": "2026-11-25T16:21:04.000Z",
       "snippet": "The Richat Structure, also known as the \"Eye of the Sahara,\" is seen from the International Space Station as it orbited above on Nov.  14, 2026.",
       "summary": "The Richat Structure is also known as the \"Eye of the Sahara.\" It was seen from the International Space Station as the station orbited above on November 14, 2026.",
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Hubble Views Ocean of Stars in Groundwork for Roman",
-      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-views-ocean-of-stars-in-groundwork-for-roman/",
-      "published": "2026-11-25T14:56:54.000Z",
-      "snippet": "These Hubble observations are part of a survey that will help researchers better interpret upcoming Nancy Grace Roman Space Telescope observations as they seek to characterize the stars and search for exoplanets in this busy region of our galaxy.",
-      "summary": "NASA’s Hubble viewed an ocean of stars in a busy part of our galaxy. This survey will help researchers understand upcoming Nancy Grace Roman Space Telescope observations as they study the stars and search for exoplanets.",
       "source": "Space"
     }
   ]
