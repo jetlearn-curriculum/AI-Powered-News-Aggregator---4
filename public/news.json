@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-11-29T17:56:18.214Z",
+  "updatedAt": "2026-11-30T00:23:12.381Z",
   "articles": [
+    {
+      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
+      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
+      "published": "2026-11-29T20:17:39.000Z",
+      "snippet": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency's Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 November 29 – Barnard 68: Dark Molecular Cloud",
       "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
@@ -88,14 +96,6 @@
       "published": "2026-11-25T16:47:29.000Z",
       "snippet": "Conversations about NASA were the norm around the dinner table during Ashley Knight’s childhood.  Her parents worked at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, and discussions about happenings at the agency continued even when they came...",
       "summary": "When Ashley Knight was a kid, her parents worked at NASA’s Goddard Space Flight Center in Greenbelt, Maryland, and talked about NASA at the dinner table. Now, Ashley works at NASA Goddard as a budget analyst.",
-      "source": "Space"
-    },
-    {
-      "title": "Eye of the Sahara",
-      "link": "https://www.nasa.gov/image-article/eye-of-the-sahara/",
-      "published": "2026-11-25T16:21:04.000Z",
-      "snippet": "The Richat Structure, also known as the \"Eye of the Sahara,\" is seen from the International Space Station as it orbited above on Nov.  14, 2026.",
-      "summary": "The Richat Structure is also known as the \"Eye of the Sahara.\" It was seen from the International Space Station as the station orbited above on November 14, 2026.",
       "source": "Space"
     }
   ]
