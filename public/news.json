@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-11-30T13:51:51.623Z",
+  "updatedAt": "2026-12-01T04:58:03.549Z",
   "articles": [
+    {
+      "title": "Hubble Studies Galaxy Similar to Milky Way",
+      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
+      "published": "2026-11-30T16:16:57.000Z",
+      "snippet": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov.  24, 2026.",
+      "summary": "The Hubble Space Telescope studied a bright galaxy called NGC 4394, which is similar to the Milky Way. The NASA and ESA image was released on November 24, 2026, and shows the galaxy with its clear galactic bar.",
+      "source": "Space"
+    },
     {
       "title": "Our solar system may have gotten a big jump-start from magnetism",
       "link": "https://www.snexplores.org/article/magnetic-field-start-solar-system",
@@ -23,7 +31,7 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
       "published": "2026-11-30T05:05:00.000Z",
       "snippet": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
+      "summary": "This Astronomy Picture of the Day page from November 30, 2026, is called \"Supermoon Before Star Cluster.\" It invites you to discover the cosmos with a different picture or photo of our fascinating universe each day.",
       "source": "Space"
     },
     {
@@ -31,7 +39,7 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
       "published": "2026-11-30T05:01:00.000Z",
       "snippet": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-      "summary": null,
+      "summary": "Low-angle sunlight lit up the highest peaks of the Himalayas in gold. At the same time, the valleys around them fell into shadow.",
       "source": "Space"
     },
     {
@@ -47,7 +55,7 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-november-29-barnard-68-dark-molecular-cloud/",
       "published": "2026-11-29T05:05:00.000Z",
       "snippet": "APOD Science APOD APOD: 2026 November 29 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
+      "summary": "The Astronomy Picture of the Day for November 29, 2026, is titled Barnard 68: Dark Molecular Cloud. Astronomy Picture of the Day helps people discover the cosmos with a different image or photograph of our universe each day.",
       "source": "Space"
     },
     {
@@ -88,14 +96,6 @@
       "published": "2026-11-27T05:01:00.000Z",
       "snippet": "A cloud layer encircled the flanks of the volcano on the Kamchatka Peninsula but left its restless summit caldera in view.",
       "summary": "Clouds surrounded the sides of the Shivelyuch volcano on the Kamchatka Peninsula. However, the restless crater at its top stayed in view.",
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 November 26 – Eye in the Sky: The Milky Way over Lençóis",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-26-eye-in-the-sky-the-milky-way-over-lencois/",
-      "published": "2026-11-26T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 November 26 – Eye… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe...",
-      "summary": "Astronomy Picture of the Day shares a different image of our universe each day. Its title for November 26, 2026, is \"Eye in the Sky: The Milky Way over Lençóis.\"",
       "source": "Space"
     }
   ]
