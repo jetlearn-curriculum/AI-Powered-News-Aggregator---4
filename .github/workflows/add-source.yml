@@ -12,6 +12,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: write
 
 concurrency:
   group: add-source
@@ -61,13 +62,28 @@ jobs:
             git push
           fi
 
-      - name: Reply and close
+      - name: Reply, trigger publish, and close
         uses: actions/github-script@v7
+        env:
+          ADD_RESULT: ${{ steps.add.outputs.result }}
+          ADD_MESSAGE: ${{ steps.add.outputs.message }}
         with:
           script: |
-            const ok = ${{ steps.add.outputs.result == 'added' }};
-            const message = `${{ steps.add.outputs.message }}`
+            const ok = process.env.ADD_RESULT === 'added';
+            const message = process.env.ADD_MESSAGE
               || 'Something went wrong. Check the Actions tab for details.';
+            if (ok) {
+              try {
+                await github.rest.actions.createWorkflowDispatch({
+                  owner: context.repo.owner,
+                  repo: context.repo.repo,
+                  workflow_id: 'update-site.yml',
+                  ref: context.payload.repository?.default_branch || 'main',
+                });
+              } catch (err) {
+                console.log('Could not trigger update-site.yml automatically:', err.message);
+              }
+            }
             await github.rest.issues.createComment({
               owner: context.repo.owner,
               repo: context.repo.repo,

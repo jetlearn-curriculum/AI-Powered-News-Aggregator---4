@@ -503,24 +503,6 @@
       }
     }
 
-    // Shared config.json loader so both fetchNews() and setUpAddSource() know if a Cloudflare Worker helper is configured.
-    let siteConfigPromise = null;
-    function getSiteConfig() {
-      if (!siteConfigPromise) {
-        siteConfigPromise = fetch('./config.json', { cache: 'no-store' })
-          .then((r) => (r.ok ? r.json() : {}))
-          .catch(() => ({}));
-      }
-      return siteConfigPromise;
-    }
-
-    function buildHelperGetUrl(baseUrl, owner, repo) {
-      const u = new URL(baseUrl, location.href);
-      u.searchParams.set('owner', owner);
-      u.searchParams.set('repo', repo);
-      return u.toString();
-    }
-
     // ---------- Add a news website ----------
     function setUpAddSource() {
       const toggle = document.getElementById('add-source-toggle');
@@ -571,7 +553,7 @@
         return data;
       }
 
-      const STORAGE_KEY = 'sn_netlify_state_v1';
+      const STORAGE_KEY = 'sn_saved_state_v1';
       let activeSourcesList = [];
       let isServerStateless = false;
 
@@ -641,25 +623,9 @@
         }
       }
 
-      let helperUrl = '';
-
       async function loadActiveSources() {
-        if (!activeSection || !activeList) return;
+        if (isGitHubPages || !activeSection || !activeList) return;
         try {
-          if (isGitHubPages) {
-            if (!helperUrl) {
-              const cfg = await getSiteConfig();
-              helperUrl = (cfg && cfg.addSourceHelper ? String(cfg.addSourceHelper).trim() : '');
-            }
-            if (!helperUrl) return;
-            const res = await fetch(buildHelperGetUrl(helperUrl, owner, repo), { cache: 'no-store' });
-            if (!res.ok) return;
-            const data = await res.json();
-            if (resetSourcesBtn) resetSourcesBtn.classList.add('hidden');
-            renderActiveSourceChips(Array.isArray(data.sources) ? data.sources : [], data.maxSources || 8);
-            return;
-          }
-
           const res = await fetch('./api/sources', { cache: 'no-store' });
           if (!res.ok) return;
           const data = await res.json();
@@ -680,7 +646,7 @@
           if (resetSourcesBtn) resetSourcesBtn.classList.add('hidden');
           renderActiveSourceChips(Array.isArray(data.sources) ? data.sources : [], maxSources);
         } catch {
-          /* ignore if server/helper endpoint unavailable */
+          /* ignore if server endpoint unavailable */
         }
       }
 
@@ -697,35 +663,19 @@
       async function removeSource(src) {
         setNote(`Removing ${escapeHtml(src.name)}...`, 'text-slate-500');
         try {
-          let res;
-          if (isGitHubPages) {
-            if (!helperUrl) throw new Error('Cloudflare helper URL is not configured.');
-            res = await fetch(helperUrl, {
-              method: 'POST',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({
-                owner,
-                repo,
-                action: 'remove',
-                feedUrl: src.feedUrl,
-                currentArticles: articlesData,
-              }),
-            });
-          } else {
-            res = await fetch('./api/sources', {
-              method: 'DELETE',
-              headers: { 'Content-Type': 'application/json' },
-              body: JSON.stringify({
-                feedUrl: src.feedUrl,
-                currentSources: activeSourcesList,
-                currentArticles: articlesData,
-              }),
-            });
-          }
+          const res = await fetch('./api/sources', {
+            method: 'DELETE',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify({
+              feedUrl: src.feedUrl,
+              currentSources: activeSourcesList,
+              currentArticles: articlesData,
+            }),
+          });
           const result = await readJsonResponse(res);
 
           isServerStateless = result.persisted === false;
-          if (isServerStateless || isGitHubPages) {
+          if (isServerStateless) {
             writeSavedState({
               sources: result.sources,
               articles: result.articles,
@@ -745,43 +695,31 @@
         }
       }
 
-      if (refreshBtn) {
+      if (refreshBtn && !isGitHubPages) {
         refreshBtn.addEventListener('click', async () => {
-          if (isGitHubPages && !helperUrl) return;
           refreshBtn.disabled = true;
           const labelSpan = refreshBtn.querySelector('span');
           if (labelSpan) labelSpan.textContent = 'Refreshing...';
           setNote('Checking all active websites for new stories...', 'text-slate-500');
           try {
-            const res = isGitHubPages
-              ? await fetch(helperUrl, {
-                  method: 'POST',
-                  headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({
-                    owner,
-                    repo,
-                    action: 'refresh',
-                    currentArticles: articlesData,
-                  }),
-                })
-              : await fetch('./api/refresh', {
-                  method: 'POST',
-                  headers: { 'Content-Type': 'application/json' },
-                  body: JSON.stringify({
-                    sources: activeSourcesList,
-                    currentArticles: articlesData,
-                  }),
-                });
+            const res = await fetch('./api/refresh', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                sources: activeSourcesList,
+                currentArticles: articlesData,
+              }),
+            });
             const result = await readJsonResponse(res);
 
             isServerStateless = result.persisted === false;
-            if (isServerStateless || isGitHubPages) {
+            if (isServerStateless) {
               writeSavedState({
                 sources: result.sources || activeSourcesList,
                 articles: result.articles,
                 updatedAt: result.updatedAt,
               });
-              if (isServerStateless && resetSourcesBtn) resetSourcesBtn.classList.remove('hidden');
+              if (resetSourcesBtn) resetSourcesBtn.classList.remove('hidden');
             }
 
             const parts = [`Loaded <span class="font-bold">${result.count}</span> stories across your websites.`];
@@ -827,18 +765,6 @@
         noteDefault.html = 'This takes two steps. Press <span class="font-semibold text-slate-700">Add it</span>, then press the green button on the page that opens.';
         resetNote();
         if (twoStepDetails) twoStepDetails.classList.remove('hidden');
-
-        getSiteConfig()
-          .then((cfg) => {
-            helperUrl = (cfg && cfg.addSourceHelper ? String(cfg.addSourceHelper).trim() : '');
-            if (helperUrl) {
-              noteDefault.html = 'Paste any news website or RSS feed address. Stories appear here right away.';
-              resetNote();
-              if (twoStepDetails) twoStepDetails.classList.add('hidden');
-              loadActiveSources();
-            }
-          })
-          .catch(() => { /* no helper, keep the two step wording */ });
       } else {
         loadActiveSources();
       }
@@ -866,8 +792,6 @@
           addViaServer(address);
           return;
         }
-
-        if (helperUrl) { askHelper(address); return; }
 
         const title = encodeURIComponent('Add news website: ' + address);
         const body = encodeURIComponent(
@@ -925,55 +849,6 @@
           if (result.aiError) parts.push(escapeHtml(result.aiError));
           else if (result.aiNotice) parts.push(escapeHtml(result.aiNotice));
           setNote(parts.join(' '), result.aiError ? 'text-amber-700' : 'text-emerald-700');
-
-          renderActiveSourceChips(result.sources || activeSourcesList);
-          if (Array.isArray(result.articles)) {
-            applyNewsPayload(result.articles, result.updatedAt);
-          } else {
-            fetchNews();
-          }
-        } catch (err) {
-          setNote(escapeHtml(err.message || 'That did not work.'), 'text-rose-600 font-semibold');
-        } finally {
-          send.disabled = false;
-          send.textContent = 'Add it';
-        }
-      }
-
-      async function askHelper(address) {
-        send.disabled = true;
-        send.textContent = 'Checking...';
-        setNote('Looking for a news feed at that address and loading stories...', 'text-slate-500');
-
-        try {
-          const res = await fetch(helperUrl, {
-            method: 'POST',
-            headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({
-              owner,
-              repo,
-              action: 'add',
-              address,
-              currentArticles: articlesData,
-            }),
-          });
-          const result = await readJsonResponse(res);
-
-          writeSavedState({
-            sources: result.sources,
-            articles: result.articles,
-            updatedAt: result.updatedAt,
-          });
-
-          input.value = '';
-          const parts = [
-            `<span class="font-bold">Added ${escapeHtml(result.name)}!</span>`,
-            `Loaded ${result.stories} kid-safe stories.`,
-          ];
-          if (result.aiApplied) parts.push('Rewritten for ages 10–14.');
-          if (result.filteredCount > 0) parts.push(`Filtered ${result.filteredCount} mature story(ies).`);
-          if (result.aiNotice) parts.push(escapeHtml(result.aiNotice));
-          setNote(parts.join(' '), 'text-emerald-700');
 
           renderActiveSourceChips(result.sources || activeSourcesList);
           if (Array.isArray(result.articles)) {
@@ -1160,7 +1035,7 @@
           topicEl.textContent = topicName;
           brandTitleEl.textContent = topicName;
 
-          // Check if backend is stateless (Netlify Functions) or GitHub Pages using Cloudflare Worker helper
+          // Check if backend is stateless and browser has custom saved sources/articles
           let useLocal = false;
           let saved = null;
           if (!location.hostname.endsWith('github.io')) {
@@ -1170,28 +1045,10 @@
                 const sData = await sRes.json();
                 if (sData.persisted === false) {
                   saved = (() => {
-                    try { return JSON.parse(localStorage.getItem('sn_netlify_state_v1') || 'null'); } catch { return null; }
+                    try { return JSON.parse(localStorage.getItem('sn_saved_state_v1') || 'null'); } catch { return null; }
                   })();
                   if (saved && Array.isArray(saved.articles) && saved.articles.length > 0) {
                     useLocal = true;
-                  }
-                }
-              }
-            } catch { /* fallback to news.json */ }
-          } else {
-            try {
-              const cfg = await getSiteConfig();
-              if (cfg && cfg.addSourceHelper) {
-                saved = (() => {
-                  try { return JSON.parse(localStorage.getItem('sn_netlify_state_v1') || 'null'); } catch { return null; }
-                })();
-                if (saved && Array.isArray(saved.articles) && saved.articles.length > 0) {
-                  const savedTs = saved.updatedAt ? Date.parse(saved.updatedAt) : 0;
-                  const fileTs = data.updatedAt ? Date.parse(data.updatedAt) : 0;
-                  if (!fileTs || !savedTs || savedTs >= fileTs) {
-                    useLocal = true;
-                  } else {
-                    try { localStorage.removeItem('sn_netlify_state_v1'); } catch { /* ignore */ }
                   }
                 }
               }

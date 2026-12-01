@@ -23,7 +23,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
     const line = `Added "${name}" (${found.feedUrl}), ${found.stories} stories.`;
     console.log(line);
     await report('result', 'added');
-    await report('message', `Added **${name}**.\n\nFeed: ${found.feedUrl}\nStories found: ${found.stories}\n\nYour site updates on its next run, or press Run workflow on the Actions tab to see it now.`);
+    await report('message', `Added **${name}**.\n\nFeed: ${found.feedUrl}\nStories found: ${found.stories}\n\nYour site is rebuilding automatically now (about 1 minute).`);
   } catch (err) {
     console.error(err.message);
     await report('result', 'failed');

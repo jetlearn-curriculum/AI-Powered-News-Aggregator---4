@@ -13,7 +13,7 @@ import {
   getFeedText as fetchRemoteFeedText,
   parseFeed,
 } from './feed-utils.mjs';
-import { summariseSingleArticle, isKidSafeBasic, cleanSnippetForKids } from './reading-level.mjs';
+import { summariseSingleArticle, isKidSafeBasic, cleanSnippetForKids, mergeArticles } from './reading-level.mjs';
 
 export { sameStory, sourcesFromConfig, parseFeed };
 
@@ -41,7 +41,6 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function main() {
   const config = JSON.parse(await readFile(CONFIG_PATH, 'utf8'));
-  let problems = 0;
 
   if (!config.newsBot) {
     try {
@@ -56,17 +55,20 @@ async function main() {
     return;
   }
 
-  let saved = { topic: config.topic, updatedAt: null, articles: [] };
-  try { saved = JSON.parse(await readFile(NEWS_PATH, 'utf8')); } catch { /* first run */ }
-  saved.articles = saved.articles.filter((a) => !a.sample);
-  const savedLinks = new Set(saved.articles.map((a) => sameStory(a.link)));
-
   const sources = sourcesFromConfig(config);
   if (sources.length === 0) {
     console.error('::error::No websites to pull from. Add a "sources" list to config.json.');
     console.error('Your website was NOT changed.');
     process.exit(1);
   }
+
+  const activeNames = new Set(sources.map((s) => s.name));
+  let saved = { topic: config.topic, updatedAt: null, articles: [] };
+  try { saved = JSON.parse(await readFile(NEWS_PATH, 'utf8')); } catch { /* first run */ }
+  saved.articles = (saved.articles || []).filter(
+    (a) => a && !a.sample && (!a.source || activeNames.has(a.source))
+  );
+  const savedLinks = new Set(saved.articles.map((a) => sameStory(a.link)));
 
   const fresh = [];
   const broken = [];
@@ -102,14 +104,11 @@ async function main() {
   }
   console.log(`${fresh.length} articles across ${sources.length - broken.length} website(s). ${newOnes.length} counted as new.`);
 
-  let articles = [...newOnes, ...saved.articles]
-    .sort((a, b) => (b.published || '').localeCompare(a.published || ''))
-    .slice(0, config.maxArticles || 12);
+  const articles = mergeArticles(newOnes, saved.articles, sources, config.maxArticles || 12);
 
   if (config.aiSummaries) {
     if (!process.env.GEMINI_API_KEY) {
-      console.error('::error::aiSummaries is true but the GEMINI_API_KEY secret is missing. Add it in Settings > Secrets and variables > Actions.');
-      problems++;
+      console.log('::notice::GEMINI_API_KEY secret is not set. Publishing stories with kid-safety filtering and feed snippets.');
     } else {
       const todo = articles.filter((a) => !a.summary).slice(0, MAX_SUMMARIES_PER_RUN);
       let ok = 0;
@@ -124,8 +123,7 @@ async function main() {
         if (i < todo.length - 1) await sleep(PAUSE_BETWEEN_AI_CALLS_MS);
       }
       if (todo.length > 0 && ok === 0) {
-        console.error('::error::Every AI summary failed. Check the API key, the model name in config.json, and the messages above.');
-        problems++;
+        console.error('::warning::AI summaries were unavailable for this run; publishing with feed snippets instead.');
       }
     }
   }
@@ -134,7 +132,6 @@ async function main() {
   await mkdir(dirname(NEWS_PATH), { recursive: true });
   await writeFile(NEWS_PATH, JSON.stringify(out, null, 2) + '\n');
   console.log(`Saved ${articles.length} articles to ${NEWS_PATH}.`);
-  if (problems) process.exit(1);
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) {
