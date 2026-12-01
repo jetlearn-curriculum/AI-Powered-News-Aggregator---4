@@ -23,7 +23,10 @@ jobs:
     # A stranger opening a request cannot change someone else's site.
     if: |
       startsWith(github.event.issue.title, 'Add news website:') &&
-      github.event.issue.user.login == github.repository_owner
+      (
+        github.event.issue.user.login == github.repository_owner ||
+        contains(fromJSON('["OWNER","MEMBER","COLLABORATOR"]'), github.event.issue.author_association)
+      )
     runs-on: ubuntu-latest
     steps:
       - name: Get the code
