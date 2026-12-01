@@ -8,8 +8,8 @@
     "dev": "node server.js",
     "start": "node server.js",
     "build:netlify": "node scripts/build-netlify.mjs",
-    "build": "node --check server.js && node --check netlify/functions/api.mjs && node --check scripts/feed-utils.mjs && node --check scripts/update-news.mjs && node --check scripts/add-source.mjs && node --check scripts/reading-level.mjs && node --check scripts/build-netlify.mjs && node scripts/build-netlify.mjs",
-    "lint": "node --check server.js && node --check netlify/functions/api.mjs && node --check scripts/feed-utils.mjs && node --check scripts/update-news.mjs && node --check scripts/add-source.mjs && node --check scripts/reading-level.mjs && node --check scripts/build-netlify.mjs"
+    "build": "node --check server.js && node --check netlify/functions/api.mjs && node --check worker/add-source-worker.js && node --check scripts/feed-utils.mjs && node --check scripts/update-news.mjs && node --check scripts/add-source.mjs && node --check scripts/reading-level.mjs && node --check scripts/build-netlify.mjs && node scripts/build-netlify.mjs",
+    "lint": "node --check server.js && node --check netlify/functions/api.mjs && node --check worker/add-source-worker.js && node --check scripts/feed-utils.mjs && node --check scripts/update-news.mjs && node --check scripts/add-source.mjs && node --check scripts/reading-level.mjs && node --check scripts/build-netlify.mjs"
   },
   "engines": {
     "node": ">=22.0.0"
