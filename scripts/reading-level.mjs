@@ -227,3 +227,76 @@ export async function adaptArticlesForYoungReaders(articles, cfg = {}, maxBatch 
     };
   }
 }
+
+function normalizeStoryLink(link) {
+  try {
+    const tidy = new URL(link);
+    tidy.search = '';
+    tidy.hash = '';
+    return tidy.toString().replace(/\/$/, '');
+  } catch {
+    return link;
+  }
+}
+
+export function mergeArticles(candidates, existingArticles, sources, maxTotal = 12) {
+  const activeNames = new Set(sources.map((s) => s.name));
+  const byKey = new Map();
+
+  for (const a of existingArticles) {
+    if (!a || !a.link || a.sample) continue;
+    if (a.source && activeNames.size > 0 && !activeNames.has(a.source)) continue;
+    const key = normalizeStoryLink(a.link);
+    if (!byKey.has(key)) byKey.set(key, a);
+  }
+
+  for (const a of candidates) {
+    if (!a || !a.link) continue;
+    const key = normalizeStoryLink(a.link);
+    const prev = byKey.get(key);
+    if (prev) {
+      byKey.set(key, {
+        ...a,
+        title: a.summary ? a.title : prev.title,
+        summary: a.summary || prev.summary || null,
+      });
+    } else {
+      byKey.set(key, a);
+    }
+  }
+
+  const all = Array.from(byKey.values()).sort((a, b) =>
+    (b.published || '').localeCompare(a.published || '')
+  );
+
+  const targetTotal = Math.max(maxTotal, sources.length * 4);
+  if (sources.length <= 1) {
+    return all.slice(0, targetTotal);
+  }
+
+  const perSourceMin = Math.max(3, Math.floor(targetTotal / sources.length));
+  const chosen = [];
+  const chosenKeys = new Set();
+
+  for (const src of sources) {
+    const srcItems = all.filter((a) => a.source === src.name).slice(0, perSourceMin);
+    for (const item of srcItems) {
+      const k = normalizeStoryLink(item.link);
+      if (!chosenKeys.has(k)) {
+        chosenKeys.add(k);
+        chosen.push(item);
+      }
+    }
+  }
+
+  for (const item of all) {
+    if (chosen.length >= targetTotal) break;
+    const k = normalizeStoryLink(item.link);
+    if (!chosenKeys.has(k)) {
+      chosenKeys.add(k);
+      chosen.push(item);
+    }
+  }
+
+  return chosen.sort((a, b) => (b.published || '').localeCompare(a.published || ''));
+}

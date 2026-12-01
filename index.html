@@ -170,7 +170,7 @@
         <!-- Opens the box below. Hidden unless this is a published site. -->
         <button id="add-source-toggle" type="button"
            class="shrink-0 inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-bold whitespace-nowrap border border-dashed border-slate-300 text-slate-600 bg-white hover:bg-slate-50 hover:text-slate-900 hover:border-slate-400 transition-all">
-          <span aria-hidden="true">+</span> Add a news website
+          <span aria-hidden="true">+</span> Add / Manage websites
         </button>
 
       </div>
@@ -205,13 +205,19 @@
         <div id="active-sources-section" class="hidden mt-4 pt-3 border-t border-slate-100">
           <div class="flex items-center justify-between gap-2 mb-2">
             <span class="text-xs font-bold text-slate-700">Active websites</span>
-            <button id="refresh-stories-btn" type="button"
-                    class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-bold text-sky-700 bg-sky-50 hover:bg-sky-100 border border-sky-200/80 disabled:opacity-60 transition-colors">
-              <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
-                <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
-              </svg>
-              <span>Refresh stories</span>
-            </button>
+            <div class="flex items-center gap-2">
+              <button id="reset-sources-btn" type="button"
+                      class="hidden inline-flex items-center gap-1 px-2.5 py-1 rounded-lg text-[11px] font-bold text-slate-600 bg-slate-100 hover:bg-slate-200 transition-colors">
+                Reset defaults
+              </button>
+              <button id="refresh-stories-btn" type="button"
+                      class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg text-[11px] font-bold text-sky-700 bg-sky-50 hover:bg-sky-100 border border-sky-200/80 disabled:opacity-60 transition-colors">
+                <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
+                </svg>
+                <span>Refresh stories</span>
+              </button>
+            </div>
           </div>
           <div id="active-sources-list" class="flex flex-wrap gap-2"></div>
         </div>
@@ -508,6 +514,7 @@
       const activeSection = document.getElementById('active-sources-section');
       const activeList = document.getElementById('active-sources-list');
       const refreshBtn = document.getElementById('refresh-stories-btn');
+      const resetSourcesBtn = document.getElementById('reset-sources-btn');
       const twoStepDetails = document.getElementById('two-step-details');
       if (!toggle || !panel || !input || !send || !note) return;
 
@@ -533,51 +540,111 @@
         return d.innerHTML;
       }
 
+      const STORAGE_KEY = 'sn_netlify_state_v1';
+      let activeSourcesList = [];
+      let isServerStateless = false;
+
+      function readSavedState() {
+        try {
+          const raw = localStorage.getItem(STORAGE_KEY);
+          return raw ? JSON.parse(raw) : null;
+        } catch {
+          return null;
+        }
+      }
+
+      function writeSavedState(state) {
+        try {
+          localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+        } catch { /* ignore storage quota errors */ }
+      }
+
+      function clearSavedState() {
+        try {
+          localStorage.removeItem(STORAGE_KEY);
+        } catch { /* ignore */ }
+      }
+
+      function applyNewsPayload(articles, updatedAt) {
+        updatedEl.textContent = formatLastUpdated(updatedAt);
+        articlesData = Array.isArray(articles) ? articles : [];
+        statCountEl.textContent = articlesData.length;
+        buildSourceButtons(articlesData);
+        renderCards();
+      }
+
+      function renderActiveSourceChips(sources, maxSources = 8) {
+        activeSourcesList = Array.isArray(sources) ? sources : [];
+        if (countEl) {
+          countEl.textContent = `${activeSourcesList.length} of ${maxSources} websites`;
+        }
+
+        activeList.innerHTML = '';
+        if (activeSourcesList.length === 0) {
+          activeSection.classList.add('hidden');
+          return;
+        }
+        activeSection.classList.remove('hidden');
+
+        for (const src of activeSourcesList) {
+          const chip = document.createElement('div');
+          chip.className = 'inline-flex items-center gap-1.5 pl-2.5 pr-1.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700';
+
+          const nameSpan = document.createElement('span');
+          nameSpan.className = 'font-semibold';
+          nameSpan.textContent = src.name;
+          nameSpan.title = src.feedUrl;
+          chip.appendChild(nameSpan);
+
+          if (activeSourcesList.length > 1) {
+            const removeBtn = document.createElement('button');
+            removeBtn.type = 'button';
+            removeBtn.title = `Remove ${src.name}`;
+            removeBtn.className = 'w-4 h-4 rounded flex items-center justify-center text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition-colors font-bold';
+            removeBtn.textContent = '×';
+            removeBtn.addEventListener('click', () => removeSource(src));
+            chip.appendChild(removeBtn);
+          }
+
+          activeList.appendChild(chip);
+        }
+      }
+
       async function loadActiveSources() {
         if (isGitHubPages || !activeSection || !activeList) return;
         try {
           const res = await fetch('./api/sources', { cache: 'no-store' });
           if (!res.ok) return;
           const data = await res.json();
-          const sources = Array.isArray(data.sources) ? data.sources : [];
           const maxSources = data.maxSources || 8;
+          isServerStateless = data.persisted === false;
 
-          if (countEl) {
-            countEl.textContent = `${sources.length} of ${maxSources} websites`;
-          }
-
-          activeList.innerHTML = '';
-          if (sources.length === 0) {
-            activeSection.classList.add('hidden');
-            return;
-          }
-          activeSection.classList.remove('hidden');
-
-          for (const src of sources) {
-            const chip = document.createElement('div');
-            chip.className = 'inline-flex items-center gap-1.5 pl-2.5 pr-1.5 py-1 rounded-lg bg-slate-50 border border-slate-200 text-xs text-slate-700';
-
-            const nameSpan = document.createElement('span');
-            nameSpan.className = 'font-semibold';
-            nameSpan.textContent = src.name;
-            nameSpan.title = src.feedUrl;
-            chip.appendChild(nameSpan);
-
-            if (sources.length > 1) {
-              const removeBtn = document.createElement('button');
-              removeBtn.type = 'button';
-              removeBtn.title = `Remove ${src.name}`;
-              removeBtn.className = 'w-4 h-4 rounded flex items-center justify-center text-slate-400 hover:text-rose-600 hover:bg-rose-50 transition-colors font-bold';
-              removeBtn.textContent = '×';
-              removeBtn.addEventListener('click', () => removeSource(src));
-              chip.appendChild(removeBtn);
+          if (isServerStateless) {
+            const saved = readSavedState();
+            if (saved && Array.isArray(saved.sources) && saved.sources.length > 0) {
+              if (resetSourcesBtn) resetSourcesBtn.classList.remove('hidden');
+              renderActiveSourceChips(saved.sources, maxSources);
+              return;
             }
-
-            activeList.appendChild(chip);
+          } else {
+            clearSavedState();
           }
+
+          if (resetSourcesBtn) resetSourcesBtn.classList.add('hidden');
+          renderActiveSourceChips(Array.isArray(data.sources) ? data.sources : [], maxSources);
         } catch {
           /* ignore if server endpoint unavailable */
         }
+      }
+
+      if (resetSourcesBtn && !isGitHubPages) {
+        resetSourcesBtn.addEventListener('click', async () => {
+          clearSavedState();
+          resetSourcesBtn.classList.add('hidden');
+          setNote('Restored default websites.', 'text-emerald-700');
+          await loadActiveSources();
+          fetchNews();
+        });
       }
 
       async function removeSource(src) {
@@ -586,14 +653,31 @@
           const res = await fetch('./api/sources', {
             method: 'DELETE',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ feedUrl: src.feedUrl }),
+            body: JSON.stringify({
+              feedUrl: src.feedUrl,
+              currentSources: activeSourcesList,
+              currentArticles: articlesData,
+            }),
           });
           const result = await res.json();
           if (!res.ok || result.error) throw new Error(result.error || 'Could not remove that website.');
 
+          isServerStateless = result.persisted === false;
+          if (isServerStateless) {
+            writeSavedState({
+              sources: result.sources,
+              articles: result.articles,
+              updatedAt: result.updatedAt,
+            });
+          }
+
           setNote(`Removed <span class="font-bold">${escapeHtml(src.name)}</span>.`, 'text-emerald-700');
-          await loadActiveSources();
-          fetchNews();
+          renderActiveSourceChips(result.sources || activeSourcesList);
+          if (Array.isArray(result.articles)) {
+            applyNewsPayload(result.articles, result.updatedAt);
+          } else {
+            fetchNews();
+          }
         } catch (err) {
           setNote(escapeHtml(err.message || 'Could not remove that website.'), 'text-rose-600 font-semibold');
         }
@@ -606,16 +690,39 @@
           if (labelSpan) labelSpan.textContent = 'Refreshing...';
           setNote('Checking all active websites for new stories...', 'text-slate-500');
           try {
-            const res = await fetch('./api/refresh', { method: 'POST' });
+            const res = await fetch('./api/refresh', {
+              method: 'POST',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                sources: activeSourcesList,
+                currentArticles: articlesData,
+              }),
+            });
             const result = await res.json();
             if (!res.ok || result.error) throw new Error(result.error || 'Could not refresh stories.');
+
+            isServerStateless = result.persisted === false;
+            if (isServerStateless) {
+              writeSavedState({
+                sources: result.sources || activeSourcesList,
+                articles: result.articles,
+                updatedAt: result.updatedAt,
+              });
+              if (resetSourcesBtn) resetSourcesBtn.classList.remove('hidden');
+            }
+
             const parts = [`Loaded <span class="font-bold">${result.count}</span> stories across your websites.`];
             if (result.aiApplied) parts.push('Reading level adapted for ages 10–14.');
             if (result.filteredCount > 0) parts.push(`Filtered ${result.filteredCount} mature story(ies).`);
             if (result.aiError) parts.push(escapeHtml(result.aiError));
             else if (result.aiNotice) parts.push(escapeHtml(result.aiNotice));
             setNote(parts.join(' '), result.aiError ? 'text-amber-700' : 'text-emerald-700');
-            fetchNews();
+
+            if (Array.isArray(result.articles)) {
+              applyNewsPayload(result.articles, result.updatedAt);
+            } else {
+              fetchNews();
+            }
           } catch (err) {
             setNote(escapeHtml(err.message || 'Could not refresh stories.'), 'text-rose-600 font-semibold');
           } finally {
@@ -716,10 +823,24 @@
           const res = await fetch('./api/sources', {
             method: 'POST',
             headers: { 'Content-Type': 'application/json' },
-            body: JSON.stringify({ address }),
+            body: JSON.stringify({
+              address,
+              currentSources: activeSourcesList,
+              currentArticles: articlesData,
+            }),
           });
           const result = await res.json();
           if (!res.ok || result.error) throw new Error(result.error || 'That did not work.');
+
+          isServerStateless = result.persisted === false;
+          if (isServerStateless) {
+            writeSavedState({
+              sources: result.sources,
+              articles: result.articles,
+              updatedAt: result.updatedAt,
+            });
+            if (resetSourcesBtn) resetSourcesBtn.classList.remove('hidden');
+          }
 
           input.value = '';
           const parts = [
@@ -731,8 +852,13 @@
           if (result.aiError) parts.push(escapeHtml(result.aiError));
           else if (result.aiNotice) parts.push(escapeHtml(result.aiNotice));
           setNote(parts.join(' '), result.aiError ? 'text-amber-700' : 'text-emerald-700');
-          await loadActiveSources();
-          fetchNews();
+
+          renderActiveSourceChips(result.sources || activeSourcesList);
+          if (Array.isArray(result.articles)) {
+            applyNewsPayload(result.articles, result.updatedAt);
+          } else {
+            fetchNews();
+          }
         } catch (err) {
           setNote(escapeHtml(err.message || 'That did not work.'), 'text-rose-600 font-semibold');
         } finally {
@@ -933,20 +1059,42 @@
           }
           return response.json();
         })
-        .then(data => {
+        .then(async data => {
           // 1. Topic as page title
           const topicName = data.topic || 'Science News';
           document.title = topicName;
           topicEl.textContent = topicName;
           brandTitleEl.textContent = topicName;
 
-          // 2. "Last updated" from updatedAt
-          updatedEl.textContent = formatLastUpdated(data.updatedAt);
+          // Check if backend is stateless (e.g. Netlify Functions) and browser has custom saved sources/articles
+          let useLocal = false;
+          let saved = null;
+          if (!location.hostname.endsWith('github.io')) {
+            try {
+              const sRes = await fetch('./api/sources', { cache: 'no-store' });
+              if (sRes.ok) {
+                const sData = await sRes.json();
+                if (sData.persisted === false) {
+                  saved = (() => {
+                    try { return JSON.parse(localStorage.getItem('sn_netlify_state_v1') || 'null'); } catch { return null; }
+                  })();
+                  if (saved && Array.isArray(saved.articles) && saved.articles.length > 0) {
+                    useLocal = true;
+                  }
+                }
+              }
+            } catch { /* fallback to news.json */ }
+          }
 
-          // 3. Articles list
-          articlesData = Array.isArray(data.articles) ? data.articles : [];
+          if (useLocal && saved) {
+            updatedEl.textContent = formatLastUpdated(saved.updatedAt || data.updatedAt);
+            articlesData = saved.articles;
+          } else {
+            updatedEl.textContent = formatLastUpdated(data.updatedAt);
+            articlesData = Array.isArray(data.articles) ? data.articles : [];
+          }
+
           statCountEl.textContent = articlesData.length;
-
           buildSourceButtons(articlesData);
           renderCards();
         })

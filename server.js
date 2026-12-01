@@ -4,12 +4,14 @@ import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { findFeed, addToConfig } from './scripts/add-source.mjs';
 import {
-  sameStory,
   sourcesFromConfig,
   getFeedText,
   parseFeed,
 } from './scripts/update-news.mjs';
-import { adaptArticlesForYoungReaders } from './scripts/reading-level.mjs';
+import {
+  adaptArticlesForYoungReaders,
+  mergeArticles,
+} from './scripts/reading-level.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const CONFIG_PATH = path.join(__dirname, 'config.json');
@@ -18,7 +20,7 @@ const PORT = Number(process.env.PORT) || 3000;
 const MAX_SOURCES = 8;
 
 const app = express();
-app.use(express.json({ limit: '16kb' }));
+app.use(express.json({ limit: '512kb' }));
 
 // Serialize config/news writes so concurrent requests never clobber JSON files.
 let writeLock = Promise.resolve();
@@ -49,75 +51,12 @@ async function writeNews(data) {
   await writeFile(NEWS_PATH, JSON.stringify(data, null, 2) + '\n');
 }
 
-function mergeArticles(candidates, existingArticles, sources, maxTotal = 12) {
-  const activeNames = new Set(sources.map((s) => s.name));
-  const byKey = new Map();
-
-  // Keep existing saved articles first (preserving AI summaries) if their source is still active
-  for (const a of existingArticles) {
-    if (!a || !a.link || a.sample) continue;
-    if (a.source && activeNames.size > 0 && !activeNames.has(a.source)) continue;
-    const key = sameStory(a.link);
-    if (!byKey.has(key)) byKey.set(key, a);
-  }
-
-  for (const a of candidates) {
-    if (!a || !a.link) continue;
-    const key = sameStory(a.link);
-    const prev = byKey.get(key);
-    if (prev) {
-      byKey.set(key, {
-        ...a,
-        title: a.summary ? a.title : prev.title,
-        summary: a.summary || prev.summary || null,
-      });
-    } else {
-      byKey.set(key, a);
-    }
-  }
-
-  const all = Array.from(byKey.values()).sort((a, b) =>
-    (b.published || '').localeCompare(a.published || '')
-  );
-
-  const targetTotal = Math.max(maxTotal, sources.length * 4);
-  if (sources.length <= 1) {
-    return all.slice(0, targetTotal);
-  }
-
-  // Guarantee every configured website keeps at least a few newest articles
-  const perSourceMin = Math.max(3, Math.floor(targetTotal / sources.length));
-  const chosen = [];
-  const chosenKeys = new Set();
-
-  for (const src of sources) {
-    const srcItems = all.filter((a) => a.source === src.name).slice(0, perSourceMin);
-    for (const item of srcItems) {
-      const k = sameStory(item.link);
-      if (!chosenKeys.has(k)) {
-        chosenKeys.add(k);
-        chosen.push(item);
-      }
-    }
-  }
-
-  for (const item of all) {
-    if (chosen.length >= targetTotal) break;
-    const k = sameStory(item.link);
-    if (!chosenKeys.has(k)) {
-      chosenKeys.add(k);
-      chosen.push(item);
-    }
-  }
-
-  return chosen.sort((a, b) => (b.published || '').localeCompare(a.published || ''));
-}
-
 // List configured news websites
 app.get('/api/sources', async (_req, res) => {
   try {
     const cfg = await readConfig();
     res.json({
+      persisted: true,
       sources: sourcesFromConfig(cfg),
       maxSources: MAX_SOURCES,
     });
@@ -165,15 +104,17 @@ app.post('/api/sources', async (req, res) => {
         sources,
         nextCfg.maxArticles || 12
       );
+      const updatedAt = new Date().toISOString();
 
       await writeNews({
         topic: nextCfg.topic || 'Science News',
-        updatedAt: new Date().toISOString(),
+        updatedAt,
         articles,
       });
 
       return {
         ok: true,
+        persisted: true,
         name,
         feedUrl: found.feedUrl,
         stories: adaptation.articles.length || found.stories,
@@ -182,6 +123,8 @@ app.post('/api/sources', async (req, res) => {
         aiNotice: adaptation.aiNotice,
         aiError: adaptation.aiError,
         sources,
+        articles,
+        updatedAt,
       };
     });
 
@@ -222,7 +165,6 @@ app.delete('/api/sources', async (req, res) => {
       const activeNames = new Set(remaining.map((s) => s.name));
       let articles = (saved.articles || []).filter((a) => !a.source || activeNames.has(a.source));
 
-      // If removing a source left too few stories, pull fresh ones from remaining sources
       if (articles.length < 4) {
         const fetched = [];
         for (const src of remaining) {
@@ -235,13 +177,14 @@ app.delete('/api/sources', async (req, res) => {
         articles = mergeArticles(adaptation.articles, articles, remaining, nextCfg.maxArticles || 12);
       }
 
+      const updatedAt = new Date().toISOString();
       await writeNews({
         topic: nextCfg.topic || 'Science News',
-        updatedAt: new Date().toISOString(),
+        updatedAt,
         articles,
       });
 
-      return { ok: true, sources: remaining };
+      return { ok: true, persisted: true, sources: remaining, articles, updatedAt };
     });
 
     res.json(result);
@@ -284,7 +227,6 @@ app.post('/api/refresh', async (_req, res) => {
       const saved = await readNews(cfg.topic || 'Science News');
       const merged = mergeArticles(fresh, saved.articles || [], sources, cfg.maxArticles || 12);
 
-      // Adapt any stories that don't yet have an age 10-14 AI summary
       const needAdaptation = merged.filter((a) => !a.summary);
       const alreadyAdapted = merged.filter((a) => Boolean(a.summary));
       const adaptation = await adaptArticlesForYoungReaders(needAdaptation, cfg, 12);
@@ -292,21 +234,26 @@ app.post('/api/refresh', async (_req, res) => {
       const articles = [...alreadyAdapted, ...adaptation.articles].sort((a, b) =>
         (b.published || '').localeCompare(a.published || '')
       );
+      const updatedAt = new Date().toISOString();
 
       await writeNews({
         topic: cfg.topic || 'Science News',
-        updatedAt: new Date().toISOString(),
+        updatedAt,
         articles,
       });
 
       return {
         ok: true,
+        persisted: true,
         count: articles.length,
         filteredCount: adaptation.filteredCount,
         aiApplied: adaptation.aiApplied,
         aiNotice: adaptation.aiNotice,
         aiError: adaptation.aiError,
         broken,
+        sources,
+        articles,
+        updatedAt,
       };
     });
 

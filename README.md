@@ -39,6 +39,18 @@ A clean, kid-friendly news aggregator with RSS/Atom feed discovery, optional Gem
    ```
 4. Open `http://localhost:3000` in your browser.
 
+## Deploying to Netlify
+
+The repository is pre-configured for Netlify via `netlify.toml` and `netlify/functions/api.mjs`:
+
+1. Connect your GitHub repository in Netlify (**Add new site > Import an existing project**).
+2. Netlify reads `netlify.toml` automatically:
+   - **Build command:** `npm run build:netlify` (outputs static assets to `dist-netlify/`)
+   - **Publish directory:** `dist-netlify`
+   - **Functions directory:** `netlify/functions` (routes `/api/*` to `netlify/functions/api.mjs`)
+3. *(Optional)* In Netlify **Site configuration > Environment variables**, add `GEMINI_API_KEY` to enable Gemini (`gemini-4-hydrogen`) reading-level rewriting for ages 10–14.
+4. Deploy! Any visitor can add, remove, and refresh custom news websites directly in the UI (saved per-browser via `localStorage` on stateless Netlify Functions).
+
 ## Adding & Managing News Websites
 
 ### From the UI (Recommended)

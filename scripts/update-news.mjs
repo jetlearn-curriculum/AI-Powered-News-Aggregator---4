@@ -6,17 +6,24 @@
 // No packages to install: it only uses what comes with Node.js.
 
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
-import { dirname } from 'node:path';
+import path, { dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { summariseSingleArticle, isKidSafeBasic, cleanSnippetForKids } from './reading-level.mjs';
 
-const CONFIG_PATH = process.env.CONFIG_PATH || 'config.json';
-const NEWS_PATH = process.env.NEWS_PATH || 'public/news.json';
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const CONFIG_PATH = process.env.CONFIG_PATH || path.resolve(__dirname, '..', 'config.json');
+const NEWS_PATH = process.env.NEWS_PATH || path.resolve(__dirname, '..', 'public', 'news.json');
 const FEED_FILE = process.env.FEED_FILE || ''; // teacher testing only: read a saved feed instead of the internet
 const GEMINI_URL = process.env.GEMINI_URL || 'https://generativelanguage.googleapis.com/v1beta/models';
 const MAX_SUMMARIES_PER_RUN = 12;
 const PAUSE_BETWEEN_AI_CALLS_MS = Number(process.env.AI_PAUSE_MS ?? 4500); // stays under the free per-minute limit
 
-const config = JSON.parse(await readFile(CONFIG_PATH, 'utf8'));
+let config = {};
+try {
+  config = JSON.parse(await readFile(CONFIG_PATH, 'utf8'));
+} catch {
+  config = {};
+}
 let problems = 0;
 
 // ===================================================================
