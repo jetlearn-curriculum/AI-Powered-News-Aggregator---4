@@ -9,11 +9,8 @@
     {
       "name": "Space",
       "feedUrl": "https://www.nasa.gov/news-release/feed/"
-    },
-    {
-      "name": "Newsforkids Category",
-      "feedUrl": "https://news.google.com/rss/search?q=site%3Anewsforkids.net%2Fcategory%2Fall_news%2Fscience&hl=en-US&gl=US&ceid=US:en"
     }
+    
   ],
   "maxArticles": 12,
   "aiSummaries": true,
