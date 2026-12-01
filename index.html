@@ -540,6 +540,19 @@
         return d.innerHTML;
       }
 
+      async function readJsonResponse(res) {
+        const raw = await res.text();
+        let data = {};
+        if (raw) {
+          try { data = JSON.parse(raw); } catch { data = {}; }
+        }
+        if (!res.ok || data.error) {
+          const msg = data.error || data.errorMessage || data.message || `Request failed (HTTP ${res.status}).`;
+          throw new Error(msg);
+        }
+        return data;
+      }
+
       const STORAGE_KEY = 'sn_netlify_state_v1';
       let activeSourcesList = [];
       let isServerStateless = false;
@@ -659,8 +672,7 @@
               currentArticles: articlesData,
             }),
           });
-          const result = await res.json();
-          if (!res.ok || result.error) throw new Error(result.error || 'Could not remove that website.');
+          const result = await readJsonResponse(res);
 
           isServerStateless = result.persisted === false;
           if (isServerStateless) {
@@ -698,8 +710,7 @@
                 currentArticles: articlesData,
               }),
             });
-            const result = await res.json();
-            if (!res.ok || result.error) throw new Error(result.error || 'Could not refresh stories.');
+            const result = await readJsonResponse(res);
 
             isServerStateless = result.persisted === false;
             if (isServerStateless) {
@@ -829,8 +840,7 @@
               currentArticles: articlesData,
             }),
           });
-          const result = await res.json();
-          if (!res.ok || result.error) throw new Error(result.error || 'That did not work.');
+          const result = await readJsonResponse(res);
 
           isServerStateless = result.persisted === false;
           if (isServerStateless) {

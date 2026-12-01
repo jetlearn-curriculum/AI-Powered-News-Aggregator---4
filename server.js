@@ -2,12 +2,13 @@ import express from 'express';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { findFeed, addToConfig } from './scripts/add-source.mjs';
 import {
+  findFeed,
+  addToConfig,
   sourcesFromConfig,
   getFeedText,
   parseFeed,
-} from './scripts/update-news.mjs';
+} from './scripts/feed-utils.mjs';
 import {
   adaptArticlesForYoungReaders,
   mergeArticles,
