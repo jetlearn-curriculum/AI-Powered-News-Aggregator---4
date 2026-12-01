@@ -1009,7 +1009,8 @@
         h2.appendChild(titleLink);
 
         // Text: summary if exists, otherwise snippet
-        const textToShow = a.summary ? a.summary : (a.snippet || '');
+        const rawTextToShow = a.summary ? a.summary : (a.snippet || '');
+        const textToShow = rawTextToShow.replace(/&nbsp;|&#160;/gi, ' ').replace(/\s+/g, ' ').trim();
         const p = document.createElement('p');
         p.className = isLargeText 
           ? "text-slate-600 text-base leading-relaxed flex-1"

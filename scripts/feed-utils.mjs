@@ -29,15 +29,21 @@ export function sourcesFromConfig(cfg = {}) {
   return [];
 }
 
-export function cleanXmlText(text = '') {
+function decodeEntitiesOnce(text) {
   return text
-    .replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1')
-    .replace(/<[^>]+>/g, ' ')
-    .replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&quot;/g, '"')
-    .replace(/&#39;|&apos;|&#8217;|&rsquo;/g, "'").replace(/&#8216;|&lsquo;/g, "'")
-    .replace(/&#8220;|&#8221;|&ldquo;|&rdquo;/g, '"').replace(/&#8211;|&ndash;/g, '-').replace(/&#8212;|&mdash;/g, '-')
-    .replace(/&nbsp;|&#160;/g, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
-    .replace(/&amp;/g, '&')
+    .replace(/&lt;/gi, '<').replace(/&gt;/gi, '>').replace(/&quot;/gi, '"')
+    .replace(/&#39;|&apos;|&#8217;|&rsquo;/gi, "'").replace(/&#8216;|&lsquo;/gi, "'")
+    .replace(/&#8220;|&#8221;|&ldquo;|&rdquo;/gi, '"').replace(/&#8211;|&ndash;/gi, '-').replace(/&#8212;|&mdash;/gi, '-')
+    .replace(/&nbsp;|&#160;/gi, ' ').replace(/&#(\d+);/g, (_, n) => String.fromCharCode(Number(n)))
+    .replace(/&amp;/gi, '&');
+}
+
+export function cleanXmlText(text = '') {
+  let out = String(text || '').replace(/<!\[CDATA\[([\s\S]*?)\]\]>/g, '$1');
+  out = out.replace(/<[^>]+>/g, ' ');
+  // Decode twice to handle double-escaped HTML inside RSS descriptions (e.g. &amp;nbsp;)
+  out = decodeEntitiesOnce(decodeEntitiesOnce(out));
+  return out
     .replace(/<[^>]+>/g, ' ')
     .replace(/\s+/g, ' ')
     .trim();
@@ -64,9 +70,24 @@ export function parseFeed(xml) {
   return blocks.map((block) => {
     const rawDate = cleanXmlText(firstTag(block, ['pubDate', 'published', 'updated', 'dc:date']));
     const date = rawDate ? new Date(rawDate) : null;
-    const snippet = cleanXmlText(firstTag(block, ['description', 'summary', 'content:encoded', 'content']));
+    const title = cleanXmlText(firstTag(block, ['title']));
+    const rawSource = cleanXmlText(firstTag(block, ['source']));
+    let snippet = cleanXmlText(firstTag(block, ['description', 'summary', 'content:encoded', 'content']));
+
+    // Google News RSS descriptions only repeat "<headline> <publisher>".
+    // Replace redundant stubs so cards never show duplicate title+source text.
+    const headlineCore = title.replace(/\s+-\s+[^-]+$/, '').trim();
+    if (
+      snippet
+      && headlineCore
+      && snippet.toLowerCase().startsWith(headlineCore.toLowerCase())
+      && snippet.length <= headlineCore.length + (rawSource.length || 35) + 10
+    ) {
+      snippet = rawSource ? `Read this story from ${rawSource}.` : '';
+    }
+
     return {
-      title: cleanXmlText(firstTag(block, ['title'])),
+      title,
       link: linkOf(block),
       published: date && !isNaN(date) ? date.toISOString() : null,
       snippet: snippet.length > 400 ? snippet.slice(0, 397).replace(/\s+\S*$/, '') + '...' : snippet,
@@ -205,6 +226,13 @@ function knownPublisherFeeds(address) {
       list.push('https://feeds.bbci.co.uk/news/rss.xml');
       return list;
     }
+    if (host === 'kids.nationalgeographic.com' || host === 'natgeokids.com') {
+      if (p.includes('science')) return ['https://www.natgeokids.com/uk/category/discover/science/rss'];
+      if (p.includes('animal')) return ['https://www.natgeokids.com/uk/category/discover/animals/rss'];
+      if (p.includes('history')) return ['https://www.natgeokids.com/uk/category/discover/history/rss'];
+      if (p.includes('geography')) return ['https://www.natgeokids.com/uk/category/discover/geography/rss'];
+      return ['https://www.natgeokids.com/uk/feed/'];
+    }
   } catch { /* ignore */ }
   return [];
 }
@@ -341,7 +369,7 @@ export async function findFeed(rawAddress) {
     `${root}/rss.xml`,
   ];
 
-  const foundTier1 = await probeBatch(tier1, true, 3000);
+  const foundTier1 = await probeBatch(tier1, true, 4500);
   if (foundTier1) return foundTier1;
 
   // Tier 2: Secondary feed paths + Google News RSS fallback (parallel, ~3s max)

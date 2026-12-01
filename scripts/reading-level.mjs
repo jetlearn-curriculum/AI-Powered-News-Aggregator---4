@@ -49,6 +49,8 @@ export function isKidSafeBasic(article) {
 // Clean up RSS feed boilerplate and keep snippets short and readable
 export function cleanSnippetForKids(rawSnippet = '') {
   let text = String(rawSnippet || '')
+    .replace(/&nbsp;|&#160;/gi, ' ')
+    .replace(/(?:…|\.\.\.)\s*Continue reading[\s\S]*$/i, '')
     .replace(/\bThe post\s+.*?\s+appeared first on\s+.*$/i, '')
     .replace(/\[\u2026\]|\[\.\.\.\]/g, '...')
     .replace(/\s+/g, ' ')
