@@ -1,6 +1,6 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-01T15:57:45.538Z",
+  "updatedAt": "2026-12-01T16:21:08.462Z",
   "articles": [
     {
       "title": "Dazzling award-winning photos reveal tiny hidden worlds",
@@ -67,14 +67,6 @@
       "source": "Space"
     },
     {
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-      "published": "2026-11-29T20:17:39.000Z",
-      "snippet": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency's Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman...",
-      "summary": "NASA successfully launched its Northrop Grumman CRS-25 mission. It is sending more science studies, technology demos, and crew supplies to the International Space Station.",
-      "source": "Space"
-    },
-    {
       "title": "Insects once had 24 legs",
       "link": "https://www.snexplores.org/article/insects-had-24-legs",
       "published": "2026-11-25T11:30:00.000Z",
@@ -83,20 +75,28 @@
       "source": "Science"
     },
     {
-      "title": "Meet the first new living cat species described in more than a century",
-      "link": "https://www.snexplores.org/article/new-living-cat-species",
-      "published": "2026-11-24T11:30:00.000Z",
-      "snippet": "Genetic tests on two of these teeny tiger cats, found in Bolivia, show they constitute a new species. They add a new branch to the feline family tree.",
+      "title": "Published in “Technology” - NewsForKids.net",
+      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1QSkpSUmI2RDgxMFVkdXlIWXlFanZMWVNiRjI2Z0tkZk1kNC1GZjZaSG5qUmR5Ni1idVdYVHdKM0lmeVV5Yk5rQmlmQVhhTDhCN1JNZEJyS1U4eWY0d29PNnZKR0tOQUxGRFlxSWJB?oc=5",
+      "published": "2018-03-10T09:34:35.000Z",
+      "snippet": "Read this story from NewsForKids.net.",
       "summary": null,
-      "source": "Science"
+      "source": "Newsforkids Category"
     },
     {
-      "title": "Hydrogels could help stop wildfires from reigniting, teens find",
-      "link": "https://www.snexplores.org/article/hydrogels-stop-wildfire-reigniting-jic",
-      "published": "2026-11-24T11:30:00.000Z",
-      "snippet": "The brothers custom built a nozzle to spray their fire-retardant hydrogels up to 60 feet.",
+      "title": "Published in “Environment” - NewsForKids.net",
+      "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBDdURnQVNGUmxXbFFsS1V6dmFHZFVta3BDQ1hqVHdSUGtPLVhmOHI3OGotQkNKQjdMWm1vU1RFYlFEWFF4ZnlfQjBCWkRiTkxNb3hqWHR0VXhyblQ0bXRJWnhkcXFmalo1V0kwbUt1aw?oc=5",
+      "published": "2018-03-10T09:34:35.000Z",
+      "snippet": "Read this story from NewsForKids.net.",
       "summary": null,
-      "source": "Science"
+      "source": "Newsforkids Category"
+    },
+    {
+      "title": "Published in “Science” - NewsForKids.net",
+      "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1RT3RNNlFmbFV2Wl9IOWdvc2NPbm82WmNmTlJ2ZE9tNGlVaTFYODVCaTlvU0pwdnpXdlBKbDJBeHloUzZSYS1VLVJ3Z3hzM1ZwM0p1NHVmektSbkZnRHc0?oc=5",
+      "published": "2018-03-10T09:34:32.000Z",
+      "snippet": "Read this story from NewsForKids.net.",
+      "summary": null,
+      "source": "Newsforkids Category"
     }
   ]
 }
