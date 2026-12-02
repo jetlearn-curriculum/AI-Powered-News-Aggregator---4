@@ -1,7 +1,31 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-01T16:28:26.528Z",
+  "updatedAt": "2026-12-02T02:48:34.643Z",
   "articles": [
+    {
+      "title": "NASA Launches Foundation Model to Support Medical Research",
+      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
+      "published": "2026-12-01T20:00:48.000Z",
+      "snippet": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
+      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
+      "published": "2026-12-01T17:00:05.000Z",
+      "snippet": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth,...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Hubble Spots Sea of Stars",
+      "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
+      "published": "2026-12-01T16:13:32.000Z",
+      "snippet": "An expanse of stars gleams in a rainbow of colors in this Nov.  25, 2026, image from NASA's Hubble Space Telescope.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Dazzling award-winning photos reveal tiny hidden worlds",
       "link": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
@@ -49,30 +73,6 @@
       "snippet": "Diamonds are hard and glittery.  Graphite is flaky and dark.",
       "summary": "The article states that diamonds are hard and glittery. It also notes that graphite is dark and flaky.",
       "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 November 30 – Supermoon Before Star Cluster",
-      "link": "https://science.nasa.gov/image-article/apod-2026-november-30-supermoon-before-star-cluster/",
-      "published": "2026-11-30T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 November 30 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is...",
-      "summary": "This Astronomy Picture of the Day page from November 30, 2026, is called \"Supermoon Before Star Cluster.\" It invites you to discover the cosmos with a different picture or photo of our fascinating universe each day.",
-      "source": "Space"
-    },
-    {
-      "title": "Alpenglow Bathes Himalayas in Gold",
-      "link": "https://science.nasa.gov/earth/earth-observatory/alpenglow-bathes-himalayas-in-gold/",
-      "published": "2026-11-30T05:01:00.000Z",
-      "snippet": "Low-angle sunlight illuminated the highest peaks while the surrounding valleys fell into shadow.",
-      "summary": "Low-angle sunlight lit up the highest peaks of the Himalayas in gold. At the same time, the valleys around them fell into shadow.",
-      "source": "Space"
-    },
-    {
-      "title": "NASA Science, Cargo Launch Aboard Northrop Grumman CRS-25",
-      "link": "https://www.nasa.gov/news-release/nasa-science-cargo-launch-aboard-northrop-grumman-crs-25/",
-      "published": "2026-11-29T20:17:39.000Z",
-      "snippet": "NASA is sending more science investigations, technology demonstrations, and crew supplies to the International Space Station following the successful launch of the agency's Northrop Grumman Commercial Resupply Services 25 mission, or Northrop Grumman...",
-      "summary": null,
-      "source": "Space"
     },
     {
       "title": "Insects once had 24 legs",
