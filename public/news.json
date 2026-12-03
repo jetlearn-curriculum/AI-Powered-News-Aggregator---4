@@ -1,28 +1,60 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-02T02:48:34.643Z",
+  "updatedAt": "2026-12-03T02:33:57.184Z",
   "articles": [
     {
-      "title": "NASA Launches Foundation Model to Support Medical Research",
-      "link": "https://science.nasa.gov/science-research/biological-foundation-model-open-source/",
-      "published": "2026-12-01T20:00:48.000Z",
-      "snippet": "Scientists at NASA have created BridgeRNA, an open-source machine learning model trained on biological data, opening the door for studies that could improve health outcomes in space and on Earth.",
+      "title": "Expedition 74 Crew Reflects on Mission, Honors Teams on Earth",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/expedition-74-crew-reflects-on-mission-honors-teams-on-earth/",
+      "published": "2026-12-02T20:22:56.000Z",
+      "snippet": "On Nov.  17, astronauts, cosmonauts, their families, and members of the NASA workforce gathered at Space Center Houston to celebrate the Expedition 74 crew’s return from a science expedition aboard the International Space Station.",
+      "summary": "On November 17, astronauts, cosmonauts, their families, and NASA workers met at Space Center Houston to celebrate the Expedition 74 crew's return. The crew looked back on their science trip on the International Space Station and honored teams on Earth.",
+      "source": "Space"
+    },
+    {
+      "title": "Approach Above Africa",
+      "link": "https://www.nasa.gov/image-article/approach-above-africa/",
+      "published": "2026-12-02T18:18:09.000Z",
+      "snippet": "In this Nov.  26, 2026, image, a Progress 97 cargo spacecraft, carrying about three tons of food, fuel, and supplies, approaches the International Space Station above the sand dunes, rocky plateaus, and isolated bedrock hills of Algeria's Saoura Valley.",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "What’s Up: December 2026 Skywatching Tips from NASA",
-      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-december-2026-skywatching-tips-from-nasa/",
-      "published": "2026-12-01T17:00:05.000Z",
-      "snippet": "A Spacecraft Visit, a Meteor Shower, and a Supermoon Europa Clipper swings past Earth, the Geminids meteor shower peaks under dark skies, and a supermoon closes out the year. Skywatching Highlights Transcript A spacecraft bound for Jupiter swings by Earth,...",
+      "title": "NASA Data Captures El Niño’s Kelvin Waves Off California Coastline",
+      "link": "https://www.nasa.gov/missions/swot/nasa-data-captures-el-ninos-kelvin-waves-off-california-coastline/",
+      "published": "2026-12-02T17:55:37.000Z",
+      "snippet": "El Niño’s impacts were on full display in Southern California coastal cities this past November when a slow-moving pulse of high sea level called a Kelvin wave lifted waters by 12 to 16 inches (30 to 40 centimeters), increasing the likelihood of high-tide...",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "Hubble Spots Sea of Stars",
-      "link": "https://www.nasa.gov/image-article/hubble-spots-sea-of-stars/",
-      "published": "2026-12-01T16:13:32.000Z",
-      "snippet": "An expanse of stars gleams in a rainbow of colors in this Nov.  25, 2026, image from NASA's Hubble Space Telescope.",
+      "title": "NASA Town Hall Schedule at AGU Fall Meeting",
+      "link": "https://science.nasa.gov/earth/nasa-town-hall-schedule-at-agu-fall-meeting/",
+      "published": "2026-12-02T17:04:56.000Z",
+      "snippet": "American Geophysical Union (AGU) 2026 Monday, December 7 11:45 AMOpening Plenary: From Earth to Space: NASA Science & Roman Telescope First Look ObservationsNASA Administrator Jared Issacman [NASA HQ]158 – South MC12:15 PMMeeting Next-Generation Landsat...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Short-term help from AI can come with longer-term costs",
+      "link": "https://www.snexplores.org/article/ai-help-long-term-costs",
+      "published": "2026-12-02T11:30:00.000Z",
+      "snippet": "Using AI for easy shortcuts makes it harder to later complete tasks without help — and more likely we’ll just give up.",
+      "summary": "Getting quick help from AI can cause problems later on. Using AI for easy shortcuts makes it harder to finish tasks without help and makes us more likely to give up.",
+      "source": "Science"
+    },
+    {
+      "title": "APOD: 2026 December 2 – The Curious Case of Abell 35",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-2-the-curious-case-of-abell-35/",
+      "published": "2026-12-02T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 2 – The… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Shades of Autumn and Winter in Japan",
+      "link": "https://science.nasa.gov/earth/earth-observatory/shades-of-autumn-and-winter-in-japan/",
+      "published": "2026-12-02T05:01:00.000Z",
+      "snippet": "Early-season snowfall topped mountains whose slopes were still tinged with fall color.",
       "summary": null,
       "source": "Space"
     },
@@ -33,30 +65,6 @@
       "snippet": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
       "summary": null,
       "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 December 1 – Asteroids Didymos and Dimorphos After Impact",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-1-asteroids-didymos-and-dimorphos-after-impact/",
-      "published": "2026-12-01T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 1 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Nor’easter Churns Atlantic Waters",
-      "link": "https://science.nasa.gov/earth/earth-observatory/noreaster-churns-atlantic-waters/",
-      "published": "2026-12-01T05:00:00.000Z",
-      "snippet": "Coastal waters off North Carolina and the Mid-Atlantic appear colored with sediment in the wake of the potent November 2026 storm.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Hubble Studies Galaxy Similar to Milky Way",
-      "link": "https://www.nasa.gov/image-article/hubble-studies-galaxy-similar-to-milky-way/",
-      "published": "2026-11-30T16:16:57.000Z",
-      "snippet": "A brilliant galaxy with a distinct galactic bar called NGC 4394 takes center stage in this NASA/ESA Hubble Space Telescope image released Nov.  24, 2026.",
-      "summary": "The Hubble Space Telescope studied a bright galaxy called NGC 4394, which is similar to the Milky Way. The NASA and ESA image was released on November 24, 2026, and shows the galaxy with its clear galactic bar.",
-      "source": "Space"
     },
     {
       "title": "Our solar system may have gotten a big jump-start from magnetism",
@@ -87,15 +95,7 @@
       "link": "https://www.snexplores.org/article/new-living-cat-species",
       "published": "2026-11-24T11:30:00.000Z",
       "snippet": "Genetic tests on two of these teeny tiger cats, found in Bolivia, show they constitute a new species. They add a new branch to the feline family tree.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "Hydrogels could help stop wildfires from reigniting, teens find",
-      "link": "https://www.snexplores.org/article/hydrogels-stop-wildfire-reigniting-jic",
-      "published": "2026-11-24T11:30:00.000Z",
-      "snippet": "The brothers custom built a nozzle to spray their fire-retardant hydrogels up to 60 feet.",
-      "summary": null,
+      "summary": "Genetic tests on two tiny tiger cats found in Bolivia show they are the first new living cat species described in more than 100 years. These cats add a new branch to the cat family tree.",
       "source": "Science"
     }
   ]
