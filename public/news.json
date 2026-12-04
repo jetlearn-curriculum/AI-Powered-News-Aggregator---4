@@ -1,7 +1,31 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-04T14:57:39.907Z",
+  "updatedAt": "2026-12-04T22:35:13.695Z",
   "articles": [
+    {
+      "title": "Artemis III Crew Inspects Orion",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+      "published": "2026-12-04T17:19:39.000Z",
+      "snippet": "In this Nov.  17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA, Italy to Provide Update on Moon Base Plans",
+      "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
+      "published": "2026-12-04T15:22:27.000Z",
+      "snippet": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec.  8, to share progress toward a sustained presence on the lunar surface with international and commercial partners.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
+      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
+      "published": "2026-12-04T15:01:22.000Z",
+      "snippet": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer...",
+      "summary": "As NASA gets ready for future Artemis missions and having people stay on the Moon, it is looking at new ways to keep spacecraft connected to Earth. NASA volunteers tracked Artemis II, and this could help future missions.",
+      "source": "Space"
+    },
     {
       "title": "Scorpion hairs inspired a device that detects breathing problems",
       "link": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
@@ -23,7 +47,7 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
       "published": "2026-12-04T05:01:00.000Z",
       "snippet": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "summary": null,
+      "summary": "A major storm grew stronger over record-warm coastal waters and soaked Southern California. It brought very heavy rain to coastal, mountain, and desert areas.",
       "source": "Space"
     },
     {
@@ -35,35 +59,11 @@
       "source": "Space"
     },
     {
-      "title": "Pixels & Parcels – Managing New Mexico’s Water with Landsat",
-      "link": "https://science.nasa.gov/earth/pixels-parcels-managing-new-mexicos-water-with-landsat/",
-      "published": "2026-12-03T19:27:00.000Z",
-      "snippet": "When water is scarce, knowing exactly how it’s been used can make all the difference.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "First Portion of NASA Hybrid Jet Engine Project Yields Successes",
-      "link": "https://www.nasa.gov/general/first-portion-nasa-hybrid-jet-engine-project/",
-      "published": "2026-12-03T18:00:00.000Z",
-      "snippet": "For years, NASA has worked with industry partners to enable a hybrid aircraft engine that runs more efficiently than modern best-in-class engines.  Now, with the work at the halfway point, NASA is entering a new phase of its push to bring the technology to...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "I Am Artemis: Patricia Ortiz",
-      "link": "https://www.nasa.gov/centers-and-facilities/armstrong/i-am-artemis-patricia-ortiz/",
-      "published": "2026-12-03T17:00:00.000Z",
-      "snippet": "When the Orion capsule reentered Earth’s atmosphere during the historic Artemis II test flight, Patricia Ortiz was focused on the heat shield.  Her team designed a system to collect shock-layer radiation data during atmospheric entry, helping improve...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
       "title": "KABOOM! How to study the science of explosions",
       "link": "https://www.snexplores.org/article/explosion-science",
       "published": "2026-12-03T11:30:00.000Z",
       "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
-      "summary": null,
+      "summary": "Studying the science of explosions helps us better understand their powerful bursts of energy. This knowledge could help protect people and answer deep questions about the universe.",
       "source": "Science"
     },
     {
@@ -79,7 +79,7 @@
       "link": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
       "published": "2026-12-01T11:30:00.000Z",
       "snippet": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
-      "summary": null,
+      "summary": "Winners of this year’s Nikon Small World contest took dazzling photos that show tiny hidden worlds. Their award-winning pictures captured flying ink droplets, a molting tardigrade, an adorable jumping spider, and more.",
       "source": "Science"
     },
     {
