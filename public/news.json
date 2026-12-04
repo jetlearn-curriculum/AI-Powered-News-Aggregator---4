@@ -1,7 +1,31 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-04T04:26:41.991Z",
+  "updatedAt": "2026-12-04T14:57:39.907Z",
   "articles": [
+    {
+      "title": "Scorpion hairs inspired a device that detects breathing problems",
+      "link": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
+      "published": "2026-12-04T11:30:00.000Z",
+      "snippet": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
+      "published": "2026-12-04T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Major Storm Soaks Southern California",
+      "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
+      "published": "2026-12-04T05:01:00.000Z",
+      "snippet": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
       "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
@@ -35,28 +59,12 @@
       "source": "Space"
     },
     {
-      "title": "Astronaut Installs IROSA",
-      "link": "https://www.nasa.gov/image-article/astronaut-installs-irosa/",
-      "published": "2026-12-03T15:40:36.000Z",
-      "snippet": "NASA astronaut Anil Menon installs an undeployed International Space Station Roll-Out Solar Array (IROSA) panel on the station’s exterior in this Nov.  5.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
       "title": "KABOOM! How to study the science of explosions",
       "link": "https://www.snexplores.org/article/explosion-science",
       "published": "2026-12-03T11:30:00.000Z",
       "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
       "summary": null,
       "source": "Science"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5084–5090: A Thanksgiving Plan Overflowing With Great Science",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5084-5090-a-thanksgiving-plan-overflowing-with-great-science/",
-      "published": "2026-12-03T07:56:43.000Z",
-      "snippet": "Written by Catherine O’Connell-Cooper, Research Scientist, APXS Strategic Planner and Payload Uplink/Downlink Lead, University New Brunswick, NB, Canada Earth planning date: Monday, Nov.  23, 2026 This Thursday, our American colleagues will celebrate...",
-      "summary": null,
-      "source": "Space"
     },
     {
       "title": "Short-term help from AI can come with longer-term costs",
@@ -88,14 +96,6 @@
       "published": "2026-11-30T11:30:00.000Z",
       "snippet": "Diamonds are hard and glittery.  Graphite is flaky and dark.",
       "summary": "The article states that diamonds are hard and glittery. It also notes that graphite is dark and flaky.",
-      "source": "Science"
-    },
-    {
-      "title": "Insects once had 24 legs",
-      "link": "https://www.snexplores.org/article/insects-had-24-legs",
-      "published": "2026-11-25T11:30:00.000Z",
-      "snippet": "A many-legged creature from long ago helps fill a major gap in the fossil record — and hints at how today’s insects ended up with just six legs.",
-      "summary": null,
       "source": "Science"
     }
   ]
