@@ -1,13 +1,29 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-04T22:35:13.695Z",
+  "updatedAt": "2026-12-05T07:59:05.537Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
+      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
+      "published": "2026-12-05T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is...",
+      "summary": "Astronomy Picture of the Day, also known as APOD, has a different image or photo of our universe each day. This entry is for December 5, 2026, and is called MESSENGER’s First Day.",
+      "source": "Space"
+    },
+    {
+      "title": "Sols 5091-5096: The Little Camera That Could",
+      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
+      "published": "2026-12-05T00:20:06.000Z",
+      "snippet": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec.  4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) —...",
+      "summary": "Written by Michelle Minitti on December 4, 2026, this update introduces a small camera on the bottom of the Curiosity rover called the Mars Descent Imager (MARDI). It mentions that Curiosity went down into Gale Crater more than 14 years ago, though the rest of the article is cut off.",
+      "source": "Space"
+    },
     {
       "title": "Artemis III Crew Inspects Orion",
       "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
       "published": "2026-12-04T17:19:39.000Z",
       "snippet": "In this Nov.  17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft...",
-      "summary": null,
+      "summary": "In a photo from November 17, 2026, the Artemis III crew smiled as they inspected an Orion spacecraft. The astronauts are Randy Bresnick, Frank Rubio, and Andre Douglas from NASA, along with Luca Parmitano from the European Space Agency.",
       "source": "Space"
     },
     {
@@ -39,23 +55,7 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
       "published": "2026-12-04T05:05:00.000Z",
       "snippet": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Major Storm Soaks Southern California",
-      "link": "https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/",
-      "published": "2026-12-04T05:01:00.000Z",
-      "snippet": "A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions.",
-      "summary": "A major storm grew stronger over record-warm coastal waters and soaked Southern California. It brought very heavy rain to coastal, mountain, and desert areas.",
-      "source": "Space"
-    },
-    {
-      "title": "NASA Head of Human Spaceflight Lori Glaze to Retire After 19 Years",
-      "link": "https://www.nasa.gov/news-release/nasa-head-of-human-spaceflight-lori-glaze-to-retire-after-19-years/",
-      "published": "2026-12-03T21:14:28.000Z",
-      "snippet": "Dr.  Lori Glaze, associate administrator for the Human Spaceflight Mission Directorate (HSMD) at NASA Headquarters in Washington, will retire, effective Thursday, Dec.",
-      "summary": null,
+      "summary": "The Astronomy Picture of the Day for December 4, 2026, is called \"Northern Mercury from BepiColombo.\" Every day, Astronomy Picture of the Day has a different picture or photo to help people discover our fascinating universe.",
       "source": "Space"
     },
     {
