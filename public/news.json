@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-06T07:41:29.289Z",
+  "updatedAt": "2026-12-06T17:56:46.092Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
+      "published": "2026-12-06T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating...",
+      "summary": "This page is from Astronomy Picture of the Day, which shares a different image or photograph of the cosmos each day. The post for December 6, 2026, is titled \"Parker: Sounds of the Solar Wind,\" but the main article is missing from the text provided.",
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
       "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
@@ -49,14 +57,6 @@
       "snippet": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
       "summary": "A sensor copies the very sensitive hairs that help scorpions hunt in the dark. This device can spot signs of breathing problems and lung disease from just one breath.",
       "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-      "published": "2026-12-04T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is...",
-      "summary": "The Astronomy Picture of the Day for December 4, 2026, is called \"Northern Mercury from BepiColombo.\" Every day, Astronomy Picture of the Day has a different picture or photo to help people discover our fascinating universe.",
-      "source": "Space"
     },
     {
       "title": "KABOOM! How to study the science of explosions",
