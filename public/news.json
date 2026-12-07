@@ -1,7 +1,39 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-07T00:18:55.999Z",
+  "updatedAt": "2026-12-07T13:39:24.543Z",
   "articles": [
+    {
+      "title": "AI players team up and defeat Minecraft’s Ender Dragon",
+      "link": "https://www.snexplores.org/article/ai-defeats-minecraft-ender-dragon",
+      "published": "2026-12-07T11:30:00.000Z",
+      "snippet": "The AI t played for more than 27 hours, dying 605 times. Researchers watched the bots’ collaboration to understand how they might solve real-world problems.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "Scientists Say: Buoyancy",
+      "link": "https://www.snexplores.org/article/scientists-say-buoyancy-definition-pronunciation",
+      "published": "2026-12-07T11:30:00.000Z",
+      "snippet": "Push a beach ball underwater and release it to see this upward force in motion.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "APOD: 2026 December 7 – Deep Andromeda",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
+      "published": "2026-12-07T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "A Greener Anatahan",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
+      "published": "2026-12-07T05:00:00.000Z",
+      "snippet": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
@@ -35,22 +67,6 @@
       "source": "Space"
     },
     {
-      "title": "NASA, Italy to Provide Update on Moon Base Plans",
-      "link": "https://www.nasa.gov/news-release/nasa-italy-to-provide-update-on-moon-base-plans/",
-      "published": "2026-12-04T15:22:27.000Z",
-      "snippet": "NASA will participate in Italian Space Day, hosted by the Embassy of Italy in Washington on Tuesday, Dec.  8, to share progress toward a sustained presence on the lunar surface with international and commercial partners.",
-      "summary": "NASA will take part in Italian Space Day at the Embassy of Italy in Washington on Tuesday, December 8. At the event, NASA and Italy will share updates on their Moon base plans with partners from other countries and businesses.",
-      "source": "Space"
-    },
-    {
-      "title": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
-      "link": "https://www.nasa.gov/technology/space-comms/nasa-volunteers-tracked-artemis-ii-could-help-future-missions/",
-      "published": "2026-12-04T15:01:22.000Z",
-      "snippet": "As NASA prepares for future Artemis missions and a sustained human presence on the Moon, the agency is evaluating new ways to expand the capabilities that keep spacecraft connected to Earth. An analysis of data collected during the Artemis II volunteer...",
-      "summary": "As NASA gets ready for future Artemis missions and having people stay on the Moon, it is looking at new ways to keep spacecraft connected to Earth. NASA volunteers tracked Artemis II, and this could help future missions.",
-      "source": "Space"
-    },
-    {
       "title": "Scorpion hairs inspired a device that detects breathing problems",
       "link": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
       "published": "2026-12-04T11:30:00.000Z",
@@ -80,22 +96,6 @@
       "published": "2026-12-01T11:30:00.000Z",
       "snippet": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
       "summary": "Winners of this year’s Nikon Small World contest took dazzling photos that show tiny hidden worlds. Their award-winning pictures captured flying ink droplets, a molting tardigrade, an adorable jumping spider, and more.",
-      "source": "Science"
-    },
-    {
-      "title": "Our solar system may have gotten a big jump-start from magnetism",
-      "link": "https://www.snexplores.org/article/magnetic-field-start-solar-system",
-      "published": "2026-11-30T11:30:00.000Z",
-      "snippet": "Roughly 4.5-billion-year-old meteorites reveal that a powerful magnetic field may have helped fuel our sun’s early growth and kick off the solar system.",
-      "summary": "Meteorites that are about 4.5 billion years old show that a strong magnetic field may have helped our sun grow early on. This magnetism may have also helped kick off our solar system.",
-      "source": "Science"
-    },
-    {
-      "title": "Scientists Say: Allotrope",
-      "link": "https://www.snexplores.org/article/scientists-say-allotrope-definition-pronunciation",
-      "published": "2026-11-30T11:30:00.000Z",
-      "snippet": "Diamonds are hard and glittery.  Graphite is flaky and dark.",
-      "summary": "The article states that diamonds are hard and glittery. It also notes that graphite is dark and flaky.",
       "source": "Science"
     }
   ]
