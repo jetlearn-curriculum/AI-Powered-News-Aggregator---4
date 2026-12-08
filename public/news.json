@@ -1,7 +1,55 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-07T13:39:24.543Z",
+  "updatedAt": "2026-12-08T04:27:13.597Z",
   "articles": [
+    {
+      "title": "NASA's Roman Space Telescope First Images Revealed",
+      "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
+      "published": "2026-12-07T23:12:16.000Z",
+      "snippet": "NASA administrator Jared Isaacman presents one of the first images from NASA's Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec.  7, 2026, photo.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
+      "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
+      "published": "2026-12-07T20:37:09.000Z",
+      "snippet": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system.  These first...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
+      "published": "2026-12-07T20:36:30.000Z",
+      "snippet": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
+      "published": "2026-12-07T20:36:13.000Z",
+      "snippet": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
+      "published": "2026-12-07T20:34:40.000Z",
+      "snippet": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
+      "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
+      "published": "2026-12-07T20:32:40.000Z",
+      "snippet": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "AI players team up and defeat Minecraft’s Ender Dragon",
       "link": "https://www.snexplores.org/article/ai-defeats-minecraft-ender-dragon",
@@ -17,54 +65,6 @@
       "snippet": "Push a beach ball underwater and release it to see this upward force in motion.",
       "summary": null,
       "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 December 7 – Deep Andromeda",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-7-deep-andromeda/",
-      "published": "2026-12-07T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 7… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "A Greener Anatahan",
-      "link": "https://science.nasa.gov/earth/earth-observatory/a-greener-anatahan/",
-      "published": "2026-12-07T05:00:00.000Z",
-      "snippet": "More than 20 years after its first recorded eruption, the Northern Mariana Islands’ Anatahan volcano is green again.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-      "published": "2026-12-06T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating...",
-      "summary": "This page is from Astronomy Picture of the Day, which shares a different image or photograph of the cosmos each day. The post for December 6, 2026, is titled \"Parker: Sounds of the Solar Wind,\" but the main article is missing from the text provided.",
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 5 – MESSENGER’s First Day",
-      "link": "https://science.nasa.gov/image-article/apod-2011-october-8-messengers-first-day-2/",
-      "published": "2026-12-05T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 5 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is...",
-      "summary": "Astronomy Picture of the Day, also known as APOD, has a different image or photo of our universe each day. This entry is for December 5, 2026, and is called MESSENGER’s First Day.",
-      "source": "Space"
-    },
-    {
-      "title": "Sols 5091-5096: The Little Camera That Could",
-      "link": "https://science.nasa.gov/blog/sols-5091-5096-the-little-camera-that-could/",
-      "published": "2026-12-05T00:20:06.000Z",
-      "snippet": "Written by Michelle Minitti, MAHLI Deputy Principal Investigator Earth planning date: Friday, Dec.  4, 2026 When Curiosity descended into Gale Crater more than 14 years ago, a small camera on the underbelly of the rover — the Mars Descent Imager (MARDI) —...",
-      "summary": "Written by Michelle Minitti on December 4, 2026, this update introduces a small camera on the bottom of the Curiosity rover called the Mars Descent Imager (MARDI). It mentions that Curiosity went down into Gale Crater more than 14 years ago, though the rest of the article is cut off.",
-      "source": "Space"
-    },
-    {
-      "title": "Artemis III Crew Inspects Orion",
-      "link": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-      "published": "2026-12-04T17:19:39.000Z",
-      "snippet": "In this Nov.  17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft...",
-      "summary": "In a photo from November 17, 2026, the Artemis III crew smiled as they inspected an Orion spacecraft. The astronauts are Randy Bresnick, Frank Rubio, and Andre Douglas from NASA, along with Luca Parmitano from the European Space Agency.",
-      "source": "Space"
     },
     {
       "title": "Scorpion hairs inspired a device that detects breathing problems",
