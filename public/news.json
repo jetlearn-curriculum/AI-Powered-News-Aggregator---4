@@ -1,13 +1,61 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-08T04:27:13.597Z",
+  "updatedAt": "2026-12-08T18:42:43.384Z",
   "articles": [
+    {
+      "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
+      "link": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
+      "published": "2026-12-08T17:39:48.000Z",
+      "snippet": "Webb’s near-infrared panorama, released on Dec.  3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years.",
+      "summary": "Released on December 3, 2026, Webb's near-infrared view highlights heavyweight stars. This wide view shows a part of the Carina Nebula that is more than 40 light-years across.",
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
+      "link": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
+      "published": "2026-12-08T16:58:13.000Z",
+      "snippet": "NASA’s two Mars rovers are closing out a year of records and new science.  Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp and is set to break a longevity...",
+      "summary": "NASA’s two Mars rovers are finishing a year of records and new science. Perseverance traveled farther than any other vehicle on another world, and Curiosity climbed more than a kilometer in height up Mount Sharp.",
+      "source": "Space"
+    },
+    {
+      "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
+      "link": "https://www.snexplores.org/article/fire-amoeba-heat-record",
+      "published": "2026-12-08T11:30:00.000Z",
+      "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "Let’s learn about fireworks chemistry",
+      "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
+      "published": "2026-12-08T11:30:00.000Z",
+      "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
+      "published": "2026-12-08T08:16:43.000Z",
+      "snippet": "APODScienceAPODAPOD: 2026 December 8 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is featured, along...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Flooding Along the Saint Johns River",
+      "link": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
+      "published": "2026-12-08T05:00:00.000Z",
+      "snippet": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA's Roman Space Telescope First Images Revealed",
       "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
       "published": "2026-12-07T23:12:16.000Z",
       "snippet": "NASA administrator Jared Isaacman presents one of the first images from NASA's Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec.  7, 2026, photo.",
-      "summary": null,
+      "summary": "NASA administrator Jared Isaacman revealed one of the first pictures from NASA's Nancy Grace Roman Space Telescope. A photo from December 7, 2026, shows him presenting it to the American Geophysical Union audience.",
       "source": "Space"
     },
     {
@@ -19,43 +67,11 @@
       "source": "Space"
     },
     {
-      "title": "NASA’s Roman Image of Orion Nebula Showcases Widespread Star Birth",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-image-of-orion-nebula-showcases-widespread-star-birth/",
-      "published": "2026-12-07T20:36:30.000Z",
-      "snippet": "Explore Roman’s Orion image to learn how the observatory extends the patchwork of small, high-res windows from previous telescopes over the entire nebula, revealing more of the star factory’s cosmic ecosystem with crisp detail.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Roman Reveals Milky Way Heart, Home of Monster Black Hole",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-milky-way-heart-home-of-monster-black-hole/",
-      "published": "2026-12-07T20:36:13.000Z",
-      "snippet": "A new image from NASA’s Nancy Grace Roman Space Telescope showcases a large chunk of the band of the Milky Way, our edge-on view of our own spiral galaxy. The mosaic released Monday is a snapshot of future Milky Way movies Roman will make on the hunt for a...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Roman Reveals Cosmic Confetti Sprinkled in Distant Galaxy Cluster",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/nasas-roman-reveals-cosmic-confetti-sprinkled-in-distant-galaxy-cluster/",
-      "published": "2026-12-07T20:34:40.000Z",
-      "snippet": "With just a single snapshot, Roman revealed an incredibly rich new view of Abell 3128, a cluster of galaxies over 800 million light-years away.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "In Single New Image, NASA’s Roman Captures Galaxy in Flux",
-      "link": "https://science.nasa.gov/missions/roman-space-telescope/in-single-new-image-nasas-roman-captures-galaxy-in-flux/",
-      "published": "2026-12-07T20:32:40.000Z",
-      "snippet": "On the outskirts of the Fornax Cluster, a new member galaxy shows signs of a turbulent move into the cosmic neighborhood in this Roman image.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
       "title": "AI players team up and defeat Minecraft’s Ender Dragon",
       "link": "https://www.snexplores.org/article/ai-defeats-minecraft-ender-dragon",
       "published": "2026-12-07T11:30:00.000Z",
       "snippet": "The AI t played for more than 27 hours, dying 605 times. Researchers watched the bots’ collaboration to understand how they might solve real-world problems.",
-      "summary": null,
+      "summary": "AI players teamed up to defeat Minecraft’s Ender Dragon after playing for more than 27 hours and dying 605 times. Researchers watched the bots work together to understand how they might solve real-world problems.",
       "source": "Science"
     },
     {
@@ -80,22 +96,6 @@
       "published": "2026-12-03T11:30:00.000Z",
       "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
       "summary": "Studying the science of explosions helps us better understand their powerful bursts of energy. This knowledge could help protect people and answer deep questions about the universe.",
-      "source": "Science"
-    },
-    {
-      "title": "Short-term help from AI can come with longer-term costs",
-      "link": "https://www.snexplores.org/article/ai-help-long-term-costs",
-      "published": "2026-12-02T11:30:00.000Z",
-      "snippet": "Using AI for easy shortcuts makes it harder to later complete tasks without help — and more likely we’ll just give up.",
-      "summary": "Getting quick help from AI can cause problems later on. Using AI for easy shortcuts makes it harder to finish tasks without help and makes us more likely to give up.",
-      "source": "Science"
-    },
-    {
-      "title": "Dazzling award-winning photos reveal tiny hidden worlds",
-      "link": "https://www.snexplores.org/article/dazzling-science-photos-nikon-2026",
-      "published": "2026-12-01T11:30:00.000Z",
-      "snippet": "Winners of this year’s Nikon Small World contest captured flying ink droplets, a molting tardigrade, an adorable jumping spider and more.",
-      "summary": "Winners of this year’s Nikon Small World contest took dazzling photos that show tiny hidden worlds. Their award-winning pictures captured flying ink droplets, a molting tardigrade, an adorable jumping spider, and more.",
       "source": "Science"
     }
   ]
