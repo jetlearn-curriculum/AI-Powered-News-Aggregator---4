@@ -1,21 +1,53 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-08T18:42:43.384Z",
+  "updatedAt": "2026-12-09T05:53:43.026Z",
   "articles": [
     {
-      "title": "Webb's Near-infrared View Highlights Heavyweight Stars",
-      "link": "https://www.nasa.gov/image-article/webbs-near-infrared-view-highlights-heavyweight-stars/",
-      "published": "2026-12-08T17:39:48.000Z",
-      "snippet": "Webb’s near-infrared panorama, released on Dec.  3, 2026, is of a region of the Carina Nebula that spans more than 40 light-years.",
-      "summary": "Released on December 3, 2026, Webb's near-infrared view highlights heavyweight stars. This wide view shows a part of the Carina Nebula that is more than 40 light-years across.",
+      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
+      "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
+      "published": "2026-12-09T02:03:37.000Z",
+      "snippet": "Written by Hayley O’Vell, Ph. D.",
+      "summary": "This text only shares the title of a Perseverance update about hoofbeats and zebras, written by Hayley O’Vell, Ph. D. The rest of the article is missing, so there are no other facts to summarize.",
       "source": "Space"
     },
     {
-      "title": "NASA’s Mars Rovers Close Out Year of Records, New Science",
-      "link": "https://www.nasa.gov/solar-system/planets/mars/nasas-mars-rovers-close-out-year-of-records-new-science/",
-      "published": "2026-12-08T16:58:13.000Z",
-      "snippet": "NASA’s two Mars rovers are closing out a year of records and new science.  Perseverance became the farthest-traveled vehicle on another world, while Curiosity surpassed a vertical kilometer in its ascent of Mount Sharp and is set to break a longevity...",
-      "summary": "NASA’s two Mars rovers are finishing a year of records and new science. Perseverance traveled farther than any other vehicle on another world, and Curiosity climbed more than a kilometer in height up Mount Sharp.",
+      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
+      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
+      "published": "2026-12-08T22:09:10.000Z",
+      "snippet": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "December 2026 Satellite Puzzler",
+      "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
+      "published": "2026-12-08T22:08:54.000Z",
+      "snippet": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
+      "summary": "The December 2026 Satellite Puzzler presents a challenge about a satellite image. You are asked to share the location of the image and explain why it is interesting.",
+      "source": "Space"
+    },
+    {
+      "title": "NASA Selects First Vendors for Space Weather Constellation",
+      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
+      "published": "2026-12-08T21:00:31.000Z",
+      "snippet": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it...",
+      "summary": "NASA announced on Tuesday that Rocket Lab and Impulse Space are the first to work on its updated space mission. Two projects called Sword and Shield will work together to measure space weather.",
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
+      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
+      "published": "2026-12-08T18:04:11.000Z",
+      "snippet": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon. ” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled...",
+      "summary": "NASA’s Perseverance Mars rover captured a view of layered slopes in an area nicknamed \"Singing Canyon.\" The wide, rising hillside has bands of light-colored rocks and boulders stretching across it.",
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
+      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
+      "published": "2026-12-08T18:00:51.000Z",
+      "snippet": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our...",
+      "summary": "Results from the first six months of NASA’s IMAP mission show new structures at the edge of the solar system. They also give new details about the shape of the heliosphere, a giant, windsock-shaped bubble made by the Sun.",
       "source": "Space"
     },
     {
@@ -23,7 +55,7 @@
       "link": "https://www.snexplores.org/article/fire-amoeba-heat-record",
       "published": "2026-12-08T11:30:00.000Z",
       "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
-      "summary": null,
+      "summary": "The \"fire amoeba\" thrives in record-breaking heat and can reproduce at 145 °F. It breaks the heat record for eukaryotes, a group of life that also includes plants, animals, and fungi.",
       "source": "Science"
     },
     {
@@ -31,40 +63,8 @@
       "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
       "published": "2026-12-08T11:30:00.000Z",
       "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
-      "summary": null,
+      "summary": "Some fireworks make big booms of red sparks, while others make whistling ribbons of blue. Chemistry is the reason why they are different.",
       "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 December 8 – Carina Nebula Complex from Roman Space Telescope",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-8-carina-nebula-complex-from-roman-space-telescope/",
-      "published": "2026-12-08T08:16:43.000Z",
-      "snippet": "APODScienceAPODAPOD: 2026 December 8 –…Today’s APODArchiveSubmissionsIndexSearchCalendarRSSEducationAboutDiscuss APOD Astronomy Picture of the Day Discover the cosmos!  Each day a different image or photograph of our fascinating universe is featured, along...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Flooding Along the Saint Johns River",
-      "link": "https://science.nasa.gov/earth/earth-observatory/flooding-along-the-saint-johns-river/",
-      "published": "2026-12-08T05:00:00.000Z",
-      "snippet": "Two rounds of extreme November rain pushed Florida’s slow-draining river to record heights.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA's Roman Space Telescope First Images Revealed",
-      "link": "https://www.nasa.gov/image-article/nasas-roman-space-telescope-first-images-revealed/",
-      "published": "2026-12-07T23:12:16.000Z",
-      "snippet": "NASA administrator Jared Isaacman presents one of the first images from NASA's Nancy Grace Roman Space Telescope to the American Geophysical Union (AGU) audience in this Dec.  7, 2026, photo.",
-      "summary": "NASA administrator Jared Isaacman revealed one of the first pictures from NASA's Nancy Grace Roman Space Telescope. A photo from December 7, 2026, shows him presenting it to the American Geophysical Union audience.",
-      "source": "Space"
-    },
-    {
-      "title": "NASA Releases First Images From Nancy Grace Roman Space Telescope",
-      "link": "https://www.nasa.gov/news-release/nasa-releases-first-images-from-nancy-grace-roman-space-telescope/",
-      "published": "2026-12-07T20:37:09.000Z",
-      "snippet": "Seven new views from NASA’s Nancy Grace Roman Space Telescope showcase the power of rapidly surveying the universe in high resolution and prove new technologies that ultimately will be used to directly image planets outside our solar system.  These first...",
-      "summary": null,
-      "source": "Space"
     },
     {
       "title": "AI players team up and defeat Minecraft’s Ender Dragon",
@@ -79,7 +79,7 @@
       "link": "https://www.snexplores.org/article/scientists-say-buoyancy-definition-pronunciation",
       "published": "2026-12-07T11:30:00.000Z",
       "snippet": "Push a beach ball underwater and release it to see this upward force in motion.",
-      "summary": null,
+      "summary": "Buoyancy is an upward force. You can see it in motion when you push a beach ball underwater and let it go.",
       "source": "Science"
     },
     {
