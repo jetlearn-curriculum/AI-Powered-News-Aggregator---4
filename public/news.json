@@ -1,54 +1,62 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-09T05:53:43.026Z",
+  "updatedAt": "2026-12-09T21:13:57.182Z",
   "articles": [
     {
-      "title": "Perseverance Update: When Hearing Hoofbeats, Think… Zebras",
-      "link": "https://science.nasa.gov/blog/perseverance-update-when-hearing-hoofbeats-think-zebras/",
-      "published": "2026-12-09T02:03:37.000Z",
-      "snippet": "Written by Hayley O’Vell, Ph. D.",
-      "summary": "This text only shares the title of a Perseverance update about hoofbeats and zebras, written by Hayley O’Vell, Ph. D. The rest of the article is missing, so there are no other facts to summarize.",
+      "title": "NASA Invites Media to Artemis III Short Stack Tanking Test",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-artemis-iii-short-stack-tanking-test/",
+      "published": "2026-12-09T19:47:42.000Z",
+      "snippet": "Media accreditation is open for activities surrounding NASA’s Artemis III short stack tanking test at the agency’s Kennedy Space Center in Florida.  This is the second SLS (Space Launch System) rocket NASA will send to the launch pad this year, following...",
+      "summary": "NASA is inviting media to the Kennedy Space Center in Florida for events around the Artemis III short stack tanking test. This is the second Space Launch System rocket NASA will send to the launch pad this year.",
       "source": "Space"
     },
     {
-      "title": "NASA, Italian Space Agency Partner to Build, Launch Moon Base Habitat",
-      "link": "https://www.nasa.gov/news-release/nasa-italian-space-agency-partner-to-build-launch-moon-base-habitat/",
-      "published": "2026-12-08T22:09:10.000Z",
-      "snippet": "Marking the first major partnership agreement since announcing the Moon Base earlier this year, NASA signed an agreement with the Italian Space Agency (ASI) on Tuesday for the design and development of a lunar habitation module. NASA Administrator Jared...",
-      "summary": null,
+      "title": "NASA’s Chandra Confirms Record-Breaking Black Hole Pair",
+      "link": "https://science.nasa.gov/missions/chandra/nasas-chandra-confirms-record-breaking-black-hole-pair/",
+      "published": "2026-12-09T19:46:11.000Z",
+      "snippet": "Astronomers found direct evidence for the tightest orbiting pair of supermassive black holes in the young universe using NASA’s Chandra X-ray Observatory, according to new research published Wednesday. These cosmic giants appear to be only 570 light-years...",
+      "summary": "Astronomers used NASA’s Chandra X-ray Observatory to confirm a record-breaking pair of giant black holes. New research shared Wednesday shows they are the tightest orbiting pair found in the young universe.",
       "source": "Space"
     },
     {
-      "title": "December 2026 Satellite Puzzler",
-      "link": "https://science.nasa.gov/earth/earth-observatory/december-2026-satellite-puzzler/",
-      "published": "2026-12-08T22:08:54.000Z",
-      "snippet": "Your challenge is to tell us the location of the satellite image and why it is interesting.",
-      "summary": "The December 2026 Satellite Puzzler presents a challenge about a satellite image. You are asked to share the location of the image and explain why it is interesting.",
+      "title": "Texas A&M University Opens Space Institute Near NASA Johnson",
+      "link": "https://www.nasa.gov/centers-and-facilities/johnson/texas-am-university-opens-space-institute-near-nasa-johnson/",
+      "published": "2026-12-09T19:26:45.000Z",
+      "snippet": "The future of space exploration is taking shape in Houston.  The Texas A&M University Space Institute opened on Nov.",
+      "summary": "Texas A&M University opened a Space Institute in Houston near NASA Johnson in November. The future of space exploration is taking shape there.",
       "source": "Space"
     },
     {
-      "title": "NASA Selects First Vendors for Space Weather Constellation",
-      "link": "https://www.nasa.gov/news-release/nasa-selects-first-vendors-for-space-weather-constellation/",
-      "published": "2026-12-08T21:00:31.000Z",
-      "snippet": "The first vendors to work with NASA’s reformulated Geospace Dynamics Constellation mission are Rocket Lab and Impulse Space, the agency announced Tuesday. Two complementary projects called Sword and Shield will take measurements of space weather as it...",
-      "summary": "NASA announced on Tuesday that Rocket Lab and Impulse Space are the first to work on its updated space mission. Two projects called Sword and Shield will work together to measure space weather.",
+      "title": "A Colorful View from the International Space Station",
+      "link": "https://www.nasa.gov/image-article/a-colorful-view-from-the-international-space-station/",
+      "published": "2026-12-09T18:50:48.000Z",
+      "snippet": "The colorful lights of fishing boats and cities across Southeast Asia illuminate this Nov.  28, 2026, long exposure photograph from the International Space Station as it orbited above Earth.",
+      "summary": "On November 28, 2026, a photograph was taken from the International Space Station as it orbited above Earth. The picture is lit up by the colorful lights of fishing boats and cities across Southeast Asia.",
       "source": "Space"
     },
     {
-      "title": "NASA’s Perseverance Views Layered Slopes of ‘Singing Canyon’",
-      "link": "https://science.nasa.gov/photojournal/nasas-perseverance-views-layered-slopes-of-singing-canyon/",
-      "published": "2026-12-08T18:04:11.000Z",
-      "snippet": "Description NASA’s Perseverance Mars rover captured this mosaic looking toward the layered slopes of an area nicknamed “Singing Canyon. ” Bands of light-toned rocky outcrops and boulders trace across the broad, rising hillside above a darker, wind-rippled...",
-      "summary": "NASA’s Perseverance Mars rover captured a view of layered slopes in an area nicknamed \"Singing Canyon.\" The wide, rising hillside has bands of light-colored rocks and boulders stretching across it.",
+      "title": "NASA Missions Benefit US Economy with Jobs, New Technologies",
+      "link": "https://www.nasa.gov/news-release/nasa-missions-benefit-us-economy-with-jobs-new-technologies/",
+      "published": "2026-12-09T18:14:54.000Z",
+      "snippet": "NASA's activities generated more than $73. 7 billion in total economic output and supported an estimated 271,315 jobs across the United States during fiscal year 2025 (FY25), according to a new report released Wednesday.",
+      "summary": "A new report says NASA's missions help the US economy with jobs and new technologies. During fiscal year 2025, NASA's activities generated more than $73.7 billion in economic output and supported about 271,315 jobs across the United States.",
       "source": "Space"
     },
     {
-      "title": "NASA’s IMAP Reveals New Structures at Solar System’s Edge",
-      "link": "https://science.nasa.gov/science-research/heliophysics/nasas-imap-reveals-new-structures-at-solar-systems-edge/",
-      "published": "2026-12-08T18:00:51.000Z",
-      "snippet": "Summary Results from the first six months of NASA’s IMAP (Interstellar Mapping and Acceleration Probe) mission reveal new structures and details about the shape of the heliosphere — the giant, windsock-shaped bubble created by the Sun that protects our...",
-      "summary": "Results from the first six months of NASA’s IMAP mission show new structures at the edge of the solar system. They also give new details about the shape of the heliosphere, a giant, windsock-shaped bubble made by the Sun.",
+      "title": "NASA’s Europa Clipper Snaps Earth Images on Way to Jupiter’s Icy Moon",
+      "link": "https://www.nasa.gov/missions/europa-clipper/nasas-europa-clipper-snaps-earth-images-on-way-to-jupiters-icy-moon/",
+      "published": "2026-12-09T17:33:54.000Z",
+      "snippet": "NASA’s Europa Clipper captured images of Earth as the spacecraft flew past on Dec.  3, using our home planet’s gravity for a boost on its way to the Jupiter system.",
+      "summary": "On December 3, NASA’s Europa Clipper spacecraft took pictures of Earth as it flew past. It used our home planet’s gravity for a boost on its way to Jupiter’s icy moon.",
       "source": "Space"
+    },
+    {
+      "title": "Watch these tiny snakes cartwheel to escape danger",
+      "link": "https://www.snexplores.org/article/video-tiny-snakes-cartwheel",
+      "published": "2026-12-09T11:30:00.000Z",
+      "snippet": "New videos offer a closer look at a rare escape behavior in some small Southeast Asian snakes.",
+      "summary": "New videos give a closer look at a rare behavior in some small snakes from Southeast Asia. These tiny snakes cartwheel to escape danger.",
+      "source": "Science"
     },
     {
       "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
@@ -88,14 +96,6 @@
       "published": "2026-12-04T11:30:00.000Z",
       "snippet": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
       "summary": "A sensor copies the very sensitive hairs that help scorpions hunt in the dark. This device can spot signs of breathing problems and lung disease from just one breath.",
-      "source": "Science"
-    },
-    {
-      "title": "KABOOM! How to study the science of explosions",
-      "link": "https://www.snexplores.org/article/explosion-science",
-      "published": "2026-12-03T11:30:00.000Z",
-      "snippet": "Better understanding explosions' powerful bursts of energy could help protect people — and answer deep questions about the universe.",
-      "summary": "Studying the science of explosions helps us better understand their powerful bursts of energy. This knowledge could help protect people and answer deep questions about the universe.",
       "source": "Science"
     }
   ]
