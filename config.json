@@ -13,6 +13,8 @@
     
   ],
   "maxArticles": 12,
+  "maxAiRequestsPerHour": 10,
+  "maxAiRequestsPerDay": 25,
   "aiSummaries": true,
   "model": "gemini-4-hydrogen",
   "summaryPrompt": "Summarise this news article in 2 short, clear sentences for a 10-14 year old reader. Use simple everyday words, keep it strictly kid-safe, and use only facts in the text below. Plain text only: no headings, no bullet points, no emojis."

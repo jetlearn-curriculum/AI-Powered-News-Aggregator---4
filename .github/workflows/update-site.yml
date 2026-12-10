@@ -39,9 +39,7 @@ jobs:
         if: hashFiles('package.json') != ''
         run: npm install --no-audit --no-fund
 
-      - name: Fetch the news (and AI summaries)
-        env:
-          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+      - name: Fetch the news
         run: node scripts/update-news.mjs
 
       - name: Save news.json to the repo

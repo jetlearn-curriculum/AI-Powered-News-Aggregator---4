@@ -19,6 +19,8 @@ const CONFIG_PATH = path.join(__dirname, 'config.json');
 const NEWS_PATH = path.join(__dirname, 'public', 'news.json');
 const PORT = Number(process.env.PORT) || 3000;
 const MAX_SOURCES = 8;
+const REFRESH_COOLDOWN_MS = 5000;
+let lastRefreshAt = 0;
 
 const app = express();
 app.use(express.json({ limit: '512kb' }));
@@ -196,6 +198,12 @@ app.delete('/api/sources', async (req, res) => {
 
 // Refresh stories from all configured websites and maintain ages 10-14 reading level
 app.post('/api/refresh', async (_req, res) => {
+  const now = Date.now();
+  if (now - lastRefreshAt < REFRESH_COOLDOWN_MS) {
+    return res.status(429).json({ error: 'Please wait a few seconds before refreshing again.' });
+  }
+  lastRefreshAt = now;
+
   try {
     const result = await withWriteLock(async () => {
       const cfg = await readConfig();
@@ -230,7 +238,9 @@ app.post('/api/refresh', async (_req, res) => {
 
       const needAdaptation = merged.filter((a) => !a.summary);
       const alreadyAdapted = merged.filter((a) => Boolean(a.summary));
-      const adaptation = await adaptArticlesForYoungReaders(needAdaptation, cfg, 12);
+      const adaptation = needAdaptation.length > 0
+        ? await adaptArticlesForYoungReaders(needAdaptation, cfg, 12)
+        : { articles: [], filteredCount: 0, aiApplied: false, aiNotice: null, aiError: null };
 
       const articles = [...alreadyAdapted, ...adaptation.articles].sort((a, b) =>
         (b.published || '').localeCompare(a.published || '')

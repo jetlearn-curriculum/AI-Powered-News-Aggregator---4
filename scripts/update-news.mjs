@@ -13,7 +13,13 @@ import {
   getFeedText as fetchRemoteFeedText,
   parseFeed,
 } from './feed-utils.mjs';
-import { summariseSingleArticle, isKidSafeBasic, cleanSnippetForKids, mergeArticles } from './reading-level.mjs';
+import {
+  summariseSingleArticle,
+  adaptArticlesForYoungReaders,
+  isKidSafeBasic,
+  cleanSnippetForKids,
+  mergeArticles,
+} from './reading-level.mjs';
 
 export { sameStory, sourcesFromConfig, parseFeed };
 
@@ -22,7 +28,6 @@ const CONFIG_PATH = process.env.CONFIG_PATH || path.resolve(__dirname, '..', 'co
 const NEWS_PATH = process.env.NEWS_PATH || path.resolve(__dirname, '..', 'public', 'news.json');
 const FEED_FILE = process.env.FEED_FILE || '';
 const MAX_SUMMARIES_PER_RUN = 12;
-const PAUSE_BETWEEN_AI_CALLS_MS = Number(process.env.AI_PAUSE_MS ?? 4500);
 
 export async function getFeedText(feedUrl) {
   if (FEED_FILE) return readFile(FEED_FILE, 'utf8');
@@ -36,8 +41,6 @@ export async function summarise(article, cfg) {
 function alreadySaved(article, savedLinks) {
   return savedLinks.has(sameStory(article.link));
 }
-
-const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 
 async function main() {
   const config = JSON.parse(await readFile(CONFIG_PATH, 'utf8'));
@@ -104,27 +107,25 @@ async function main() {
   }
   console.log(`${fresh.length} articles across ${sources.length - broken.length} website(s). ${newOnes.length} counted as new.`);
 
-  const articles = mergeArticles(newOnes, saved.articles, sources, config.maxArticles || 12);
+  let articles = mergeArticles(newOnes, saved.articles, sources, config.maxArticles || 12);
 
   if (config.aiSummaries) {
-    if (!process.env.GEMINI_API_KEY) {
-      console.log('::notice::GEMINI_API_KEY secret is not set. Publishing stories with kid-safety filtering and feed snippets.');
-    } else {
-      const todo = articles.filter((a) => !a.summary).slice(0, MAX_SUMMARIES_PER_RUN);
-      let ok = 0;
-      for (const [i, a] of todo.entries()) {
-        try {
-          a.summary = await summarise(a, config);
-          ok++;
-          console.log(`Summarised: ${a.title}`);
-        } catch (err) {
-          console.error(`::warning::No summary for "${a.title}": ${err.message}`);
-        }
-        if (i < todo.length - 1) await sleep(PAUSE_BETWEEN_AI_CALLS_MS);
+    const todo = articles.filter((a) => !a.summary);
+    const alreadyAdapted = articles.filter((a) => Boolean(a.summary));
+    if (todo.length > 0) {
+      const adaptation = await adaptArticlesForYoungReaders(todo, config, MAX_SUMMARIES_PER_RUN);
+      if (adaptation.aiNotice) {
+        console.log(`::notice::${adaptation.aiNotice}`);
       }
-      if (todo.length > 0 && ok === 0) {
-        console.error('::warning::AI summaries were unavailable for this run; publishing with feed snippets instead.');
+      if (adaptation.aiError) {
+        console.error(`::warning::${adaptation.aiError}`);
       }
+      if (adaptation.aiApplied) {
+        console.log(`Adapted ${adaptation.articles.length} article(s) in 1 batched Gemini request.`);
+      }
+      articles = [...alreadyAdapted, ...adaptation.articles].sort((a, b) =>
+        (b.published || '').localeCompare(a.published || '')
+      );
     }
   }
 

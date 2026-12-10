@@ -307,38 +307,44 @@
 
   <!-- About & Educational Footer Section -->
   <section id="about-section" class="bg-white border-t border-slate-200 mt-12 py-10 px-4 sm:px-6">
-    <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-start justify-between gap-8">
-      
-      <div class="max-w-md">
-        <div class="flex items-center gap-2 mb-3">
-          <span class="w-6 h-6 rounded-md bg-sky-500 flex items-center justify-center text-white text-xs font-bold">SN</span>
-          <span class="font-display font-bold text-slate-900">About Science News</span>
-        </div>
-        <p class="text-sm text-slate-600 leading-relaxed">
-          Designed for curious readers ages 10 to 14. This one-page site pulls from educational science feeds and displays accessible summaries so you can discover the world around you.
-        </p>
-      </div>
-
-      <div class="grid grid-cols-1 sm:grid-cols-2 gap-6 text-xs text-slate-600">
-        <div>
-          <div class="font-bold text-slate-900 uppercase tracking-wider mb-2">How it works</div>
-          <p class="leading-relaxed">
-            Stories are refreshed automatically and stored in <code class="bg-slate-100 text-slate-800 px-1 py-0.5 rounded">news.json</code>. Each article includes a direct link to the original publication.
+    <div class="max-w-6xl mx-auto">
+      <div class="flex flex-col lg:flex-row items-start justify-between gap-8">
+        <div class="max-w-sm">
+          <div class="flex items-center gap-2 mb-3">
+            <span class="w-6 h-6 rounded-md bg-sky-500 flex items-center justify-center text-white text-xs font-bold">SN</span>
+            <span class="font-display font-bold text-slate-900">About This Feed</span>
+          </div>
+          <p class="text-sm text-slate-600 leading-relaxed">
+            Built for curious readers ages 10 to 14. This site collects real science headlines from trusted publications, checks them for kid-friendly reading, and lets you listen or read at your own pace.
           </p>
         </div>
-        <div>
-          <div class="font-bold text-slate-900 uppercase tracking-wider mb-2">Kid-Safe Reading</div>
-          <p class="leading-relaxed">
-            Content is selected for scientific accuracy and classroom-friendly suitability, featuring discoveries across astronomy, biology, and physics.
-          </p>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-5 flex-1 text-xs text-slate-600">
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+            <div class="font-bold text-slate-900 mb-1.5">1. Picks trusted feeds</div>
+            <p class="leading-relaxed">
+              News websites listed in <code class="bg-white border border-slate-200 text-slate-800 px-1 py-0.5 rounded">config.json</code> are checked automatically for new RSS and Atom stories.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+            <div class="font-bold text-slate-900 mb-1.5">2. Keeps it kid-safe</div>
+            <p class="leading-relaxed">
+              Mature topics are filtered out, headlines and snippets are tidied up for ages 10–14, and stories are saved in <code class="bg-white border border-slate-200 text-slate-800 px-1 py-0.5 rounded">news.json</code>.
+            </p>
+          </div>
+          <div class="p-4 rounded-xl bg-slate-50 border border-slate-200/80">
+            <div class="font-bold text-slate-900 mb-1.5">3. Easy to explore</div>
+            <p class="leading-relaxed">
+              Filter by website, search any science keyword, switch on <span class="font-semibold text-slate-800">Large Text</span>, or press <span class="font-semibold text-slate-800">Listen</span> to hear a story read aloud. Every card links back to the original article.
+            </p>
+          </div>
         </div>
       </div>
 
-    </div>
-
-    <div class="max-w-6xl mx-auto mt-8 pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
-      <div>Science News · A project for young scientists</div>
-      <div>Static feed reader · No servers · No tracking</div>
+      <div class="mt-8 pt-6 border-t border-slate-100 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-slate-500">
+        <div>Science News · A project for young scientists</div>
+        <div>Kid-friendly science feed reader · No ads · No tracking</div>
+      </div>
     </div>
   </section>
 

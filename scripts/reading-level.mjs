@@ -1,4 +1,14 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import path, { dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
 import { GoogleGenAI, Type } from '@google/genai';
+
+const __dirname = dirname(fileURLToPath(import.meta.url));
+const USAGE_FILE = process.env.GEMINI_USAGE_FILE || path.resolve(__dirname, '..', '.gemini-usage.json');
+const ONE_HOUR_MS = 60 * 60 * 1000;
+const ONE_DAY_MS = 24 * ONE_HOUR_MS;
+const DEFAULT_MAX_PER_HOUR = 10;
+const DEFAULT_MAX_PER_DAY = 25;
 
 const DEFAULT_MODEL = 'gemini-4-hydrogen';
 const DEPRECATED_MODELS = new Set([
@@ -16,6 +26,89 @@ export function resolveModel(configuredModel) {
     return DEFAULT_MODEL;
   }
   return configuredModel;
+}
+
+function parseLimit(envVal, cfgVal, fallback) {
+  for (const candidate of [envVal, cfgVal]) {
+    if (candidate !== undefined && candidate !== null && candidate !== '') {
+      const n = Number(candidate);
+      if (Number.isFinite(n) && n >= 0) return Math.floor(n);
+    }
+  }
+  return fallback;
+}
+
+export function getQuotaLimits(cfg = {}) {
+  return {
+    maxPerHour: parseLimit(process.env.GEMINI_MAX_REQUESTS_PER_HOUR, cfg.maxAiRequestsPerHour, DEFAULT_MAX_PER_HOUR),
+    maxPerDay: parseLimit(process.env.GEMINI_MAX_REQUESTS_PER_DAY, cfg.maxAiRequestsPerDay, DEFAULT_MAX_PER_DAY),
+  };
+}
+
+let quotaLock = Promise.resolve();
+function withQuotaLock(fn) {
+  const next = quotaLock.then(fn, fn);
+  quotaLock = next.catch(() => {});
+  return next;
+}
+
+async function readUsageTimestamps(now) {
+  try {
+    const data = JSON.parse(await readFile(USAGE_FILE, 'utf8'));
+    if (Array.isArray(data?.timestamps)) {
+      return data.timestamps.filter((t) => typeof t === 'number' && now - t < ONE_DAY_MS);
+    }
+  } catch { /* first run or missing file */ }
+  return [];
+}
+
+async function writeUsageTimestamps(timestamps) {
+  try {
+    await writeFile(USAGE_FILE, JSON.stringify({ timestamps }, null, 2) + '\n');
+  } catch { /* ignore read-only FS errors */ }
+}
+
+export async function getGeminiUsageStatus(cfg = {}) {
+  const now = Date.now();
+  const { maxPerHour, maxPerDay } = getQuotaLimits(cfg);
+  const timestamps = await readUsageTimestamps(now);
+  const usedLastHour = timestamps.filter((t) => now - t < ONE_HOUR_MS).length;
+  const usedLastDay = timestamps.length;
+  return {
+    usedLastHour,
+    usedLastDay,
+    maxPerHour,
+    maxPerDay,
+    remainingHour: Math.max(0, maxPerHour - usedLastHour),
+    remainingDay: Math.max(0, maxPerDay - usedLastDay),
+  };
+}
+
+async function consumeGeminiQuota(cfg = {}) {
+  return withQuotaLock(async () => {
+    const now = Date.now();
+    const { maxPerHour, maxPerDay } = getQuotaLimits(cfg);
+    const timestamps = await readUsageTimestamps(now);
+    const usedLastHour = timestamps.filter((t) => now - t < ONE_HOUR_MS).length;
+    const usedLastDay = timestamps.length;
+
+    if (usedLastDay >= maxPerDay) {
+      return {
+        allowed: false,
+        notice: `Daily AI request cap reached (${usedLastDay}/${maxPerDay}). Loaded stories with kid-safety filtering and snippets.`,
+      };
+    }
+    if (usedLastHour >= maxPerHour) {
+      return {
+        allowed: false,
+        notice: `Hourly AI request cap reached (${usedLastHour}/${maxPerHour}). Loaded stories with kid-safety filtering and snippets.`,
+      };
+    }
+
+    timestamps.push(now);
+    await writeUsageTimestamps(timestamps);
+    return { allowed: true, notice: null };
+  });
 }
 
 export function getGeminiClient() {
@@ -83,6 +176,11 @@ export async function summariseSingleArticle(article, cfg = {}) {
     throw new Error('GEMINI_API_KEY is not configured in Settings > Secrets.');
   }
 
+  const quota = await consumeGeminiQuota(cfg);
+  if (!quota.allowed) {
+    throw new Error(quota.notice);
+  }
+
   const prompt = cfg.summaryPrompt
     || 'Summarise this news article in 2 short, clear sentences for a 10-14 year old reader. Use simple everyday words, keep it strictly kid-safe, and use only facts in the text below. Plain text only: no headings, no bullet points, no emojis.';
 
@@ -136,6 +234,17 @@ export async function adaptArticlesForYoungReaders(articles, cfg = {}, maxBatch 
       filteredCount: preFilteredOut,
       aiApplied: true,
       aiNotice: null,
+      aiError: null,
+    };
+  }
+
+  const quota = await consumeGeminiQuota(cfg);
+  if (!quota.allowed) {
+    return {
+      articles: preFiltered,
+      filteredCount: preFilteredOut,
+      aiApplied: false,
+      aiNotice: quota.notice,
       aiError: null,
     };
   }
@@ -212,7 +321,7 @@ export async function adaptArticlesForYoungReaders(articles, cfg = {}, maxBatch 
   } catch (err) {
     const rawMsg = String(err?.message || 'Gemini API request failed.');
     let friendlyError = rawMsg;
-    if (/403|PERMISSION_DENIED|API_KEY_INVALID|400/i.test(rawMsg)) {
+    if (/401|403|UNAUTHENTICATED|PERMISSION_DENIED|API_KEY_INVALID|API key not valid|400/i.test(rawMsg)) {
       friendlyError = 'Could not verify GEMINI_API_KEY. Please check your key in Settings > Secrets.';
     } else if (/429|RESOURCE_EXHAUSTED/i.test(rawMsg)) {
       friendlyError = 'Gemini API quota reached (429). Stories loaded with basic safety filtering.';
