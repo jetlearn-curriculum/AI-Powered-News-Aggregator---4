@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-10T09:44:19.591Z",
+  "updatedAt": "2026-12-10T13:06:32.077Z",
   "articles": [
+    {
+      "title": "How one writer explored what brain rot does to us",
+      "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
+      "published": "2026-12-10T11:30:00.000Z",
+      "snippet": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "Is the Southwest’s megadrought here to stay?",
+      "link": "https://www.snexplores.org/article/us-southwest-megadrought-climate",
+      "published": "2026-12-10T11:30:00.000Z",
+      "snippet": "After experiencing a historic drought lasting more than a quarter century, this vast region might face a long stretch of even drier years ahead.",
+      "summary": null,
+      "source": "Science"
+    },
     {
       "title": "APOD: 2026 December 10 – Toward the Galactic Center Roman",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-10-toward-the-galactic-center-with-roman/",
@@ -79,22 +95,6 @@
       "link": "https://www.snexplores.org/article/ai-defeats-minecraft-ender-dragon",
       "published": "2026-12-07T11:30:00.000Z",
       "snippet": "The AI t played for more than 27 hours, dying 605 times. Researchers watched the bots’ collaboration to understand how they might solve real-world problems.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "Scientists Say: Buoyancy",
-      "link": "https://www.snexplores.org/article/scientists-say-buoyancy-definition-pronunciation",
-      "published": "2026-12-07T11:30:00.000Z",
-      "snippet": "Push a beach ball underwater and release it to see this upward force in motion.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "Scorpion hairs inspired a device that detects breathing problems",
-      "link": "https://www.snexplores.org/article/scorpion-hair-detect-breathing-problems",
-      "published": "2026-12-04T11:30:00.000Z",
-      "snippet": "By copying the ultrasensitive hairs that help scorpions hunt in darkness, this sensor can pick up signs of lung disease from a single breath.",
       "summary": null,
       "source": "Science"
     }
