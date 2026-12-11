@@ -1,54 +1,62 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-11T05:56:13.843Z",
+  "updatedAt": "2026-12-11T23:39:52.293Z",
   "articles": [
     {
-      "title": "APOD: 2026 December 11 – Galaxies in the Furnace",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-11-galaxies-in-the-furnace/",
-      "published": "2026-12-11T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 11 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
+      "title": "Historical Wind Tunnel Gallery",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
+      "published": "2026-12-11T19:22:28.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA.",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "Twin Cyclones, Opposite Spin",
-      "link": "https://science.nasa.gov/earth/earth-observatory/twin-cyclones-opposite-spin/",
-      "published": "2026-12-11T05:00:00.000Z",
-      "snippet": "Separated by the equator, tropical cyclones Kaani and Bertrand spun over the Indian Ocean as near-mirror images.",
+      "title": "Basic Object Motion",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
+      "published": "2026-12-11T17:05:34.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways.",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "More Than 1000 NASA Volunteers Have Co-Authored Scientific Papers",
-      "link": "https://science.nasa.gov/get-involved/citizen-science/1000-nasa-volunteers-have-co-authored-scientific-papers/",
-      "published": "2026-12-10T22:55:00.000Z",
-      "snippet": "After a recent count, NASA is proud to report that more than 1000 people who have volunteered for NASA science projects have co-authored peer-reviewed research papers with scientists on those project teams. Thirty of these papers have volunteers as first...",
+      "title": "Motion of Free Falling Object",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
+      "published": "2026-12-11T17:04:57.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because...",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "NASA’s Space Station Research Advances Future Moon, Mars Infrastructure",
-      "link": "https://www.nasa.gov/missions/station/iss-research/nasas-space-station-research-advances-future-moon-mars-infrastructure/",
-      "published": "2026-12-10T16:30:00.000Z",
-      "snippet": "Getting humans to the Moon and Mars is one challenge. Staying there is another, requiring new ways to build habitats, manufacture materials, and repair equipment far from Earth.",
+      "title": "Free Fall without Air Resistance",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
+      "published": "2026-12-11T17:04:40.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the...",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "Replica Spacesuit at Embassy of Italy",
-      "link": "https://www.nasa.gov/image-article/replica-spacesuit-at-embassy-of-italy/",
-      "published": "2026-12-10T16:12:40.000Z",
-      "snippet": "A spacesuit replica is seen at Italian Space Day at the Embassy of Italy in Washington, Tuesday, Dec. 8, 2026.",
+      "title": "Falling Object with Air Resistance",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
+      "published": "2026-12-11T17:04:24.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the...",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "NASA’s HiCAM Project Advances Aircraft Manufacturing Technologies",
-      "link": "https://www.nasa.gov/centers-and-facilities/langley/nasas-hicam-project-advances-aircraft-manufacturing-technologies/",
-      "published": "2026-12-10T14:40:16.000Z",
-      "snippet": "NASA’s Hi-Rate Composite Aircraft Manufacturing (HiCAM) project reached a key milestone in advancing faster aircraft production when its manufacturing teams reached agreement on designs for large-scale wing and fuselage demonstrations planned for 2028 and...",
+      "title": "Aircraft Motion - Newton's first law",
+      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
+      "published": "2026-12-11T17:03:30.000Z",
+      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton's First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object...",
       "summary": null,
       "source": "Space"
+    },
+    {
+      "title": "A choir of ancient insects filled Jurassic rainforests with song",
+      "link": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
+      "published": "2026-12-11T11:30:00.000Z",
+      "snippet": "Sound-making structures on preserved wings reveal the ancient insects’ mating calls. This allowed scientists to re-create part of a Jurassic soundscape.",
+      "summary": null,
+      "source": "Science"
     },
     {
       "title": "How one writer explored what brain rot does to us",
@@ -87,14 +95,6 @@
       "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
       "published": "2026-12-08T11:30:00.000Z",
       "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "AI players team up and defeat Minecraft’s Ender Dragon",
-      "link": "https://www.snexplores.org/article/ai-defeats-minecraft-ender-dragon",
-      "published": "2026-12-07T11:30:00.000Z",
-      "snippet": "The AI t played for more than 27 hours, dying 605 times. Researchers watched the bots’ collaboration to understand how they might solve real-world problems.",
       "summary": null,
       "source": "Science"
     }
