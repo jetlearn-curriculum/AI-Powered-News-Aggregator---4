@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-11T23:39:52.293Z",
+  "updatedAt": "2026-12-12T14:52:32.082Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
+      "published": "2026-12-12T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Historical Wind Tunnel Gallery",
       "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
@@ -39,14 +47,6 @@
       "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/falling-object-with-air-resistance/",
       "published": "2026-12-11T17:04:24.000Z",
       "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Falling Object with Air Resistance Force An object that is falling through the atmosphere is subjected to two external forces. The first force is the gravitational force, expressed as the weight of the object, and the...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Aircraft Motion - Newton's first law",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/aircraft-motion-newtons-first-law/",
-      "published": "2026-12-11T17:03:30.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Aircraft Motion – Newton's First Law Newton’s Laws of Motion Sir Isaac Newton first presented his three laws of motion in the “Principia Mathematica Philosophiae Naturalis” in 1686. His first law states that every object...",
       "summary": null,
       "source": "Space"
     },
