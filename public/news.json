@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-13T05:59:13.094Z",
+  "updatedAt": "2026-12-13T21:47:13.327Z",
   "articles": [
+    {
+      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
+      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
+      "published": "2026-12-13T16:59:26.000Z",
+      "snippet": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
@@ -39,14 +47,6 @@
       "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
       "published": "2026-12-11T17:04:57.000Z",
       "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Free Fall without Air Resistance",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/free-fall-without-air-resistance/",
-      "published": "2026-12-11T17:04:40.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Free Fall without Air Resistance Weight Equation An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. The weight equation defines the...",
       "summary": null,
       "source": "Space"
     },
