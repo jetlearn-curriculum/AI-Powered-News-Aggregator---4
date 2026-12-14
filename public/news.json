@@ -1,7 +1,39 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-13T21:47:13.327Z",
+  "updatedAt": "2026-12-14T14:19:14.605Z",
   "articles": [
+    {
+      "title": "Scientists Say: Habitat",
+      "link": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
+      "published": "2026-12-14T11:30:00.000Z",
+      "snippet": "Think of an aquarium tank or a pet tarantula's terrarium as a humanmade habitat.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "A true blue rose finally exists",
+      "link": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
+      "published": "2026-12-14T11:30:00.000Z",
+      "snippet": "Scientists engineered roses to make blue pigments. But it took colorless helper molecules to finally get blue blooms.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
+      "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
+      "published": "2026-12-14T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Record Heat in California’s Coastal Waters",
+      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "published": "2026-12-14T05:01:00.000Z",
+      "snippet": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
       "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
@@ -35,22 +67,6 @@
       "source": "Space"
     },
     {
-      "title": "Basic Object Motion",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/basic-object-motion/",
-      "published": "2026-12-11T17:05:34.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Basic Object Motion Objects We live in a world that is defined by three spatial dimensions and one time dimension. Objects move within this domain in two ways.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Motion of Free Falling Object",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/motion-of-free-falling-object/",
-      "published": "2026-12-11T17:04:57.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS Motion of Free Falling Object Free Falling An object that falls through a vacuum is subjected to only one external force, the gravitational force, expressed as the weight of the object. An object that is moving only because...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
       "title": "A choir of ancient insects filled Jurassic rainforests with song",
       "link": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
       "published": "2026-12-11T11:30:00.000Z",
@@ -79,22 +95,6 @@
       "link": "https://www.snexplores.org/article/video-tiny-snakes-cartwheel",
       "published": "2026-12-09T11:30:00.000Z",
       "snippet": "New videos offer a closer look at a rare escape behavior in some small Southeast Asian snakes.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "Meet the ‘fire amoeba,’ which thrives in record-breaking heat",
-      "link": "https://www.snexplores.org/article/fire-amoeba-heat-record",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Able to reproduce at 145 °F, the amoeba breaks the heat-tolerance record for eukaryotes — a domain of life that also includes plants, animals and fungi.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "Let’s learn about fireworks chemistry",
-      "link": "https://www.snexplores.org/article/lets-learn-about-fireworks-chemistry",
-      "published": "2026-12-08T11:30:00.000Z",
-      "snippet": "Why are some fireworks big booms of red sparks, while others are whistling ribbons of blue? Chemistry.",
       "summary": null,
       "source": "Science"
     }
