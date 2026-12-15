@@ -1,7 +1,39 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-14T14:19:14.605Z",
+  "updatedAt": "2026-12-15T08:51:42.045Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
+      "published": "2026-12-15T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 15 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Many Shades of Lake Magadi",
+      "link": "https://science.nasa.gov/earth/earth-observatory/many-shades-of-lake-magadi/",
+      "published": "2026-12-15T05:01:00.000Z",
+      "snippet": "The hypersaline lake in southern Kenya displays various pinks, greens, and reds.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA Invites Media to Boeing’s Starliner Launch",
+      "link": "https://www.nasa.gov/news-release/nasa-invites-media-to-boeings-starliner-launch/",
+      "published": "2026-12-14T21:57:22.000Z",
+      "snippet": "Media accreditation now is open for the launch of NASA’s Boeing Starliner-1 mission to the International Space Station. NASA and Boeing are preparing to fly an uncrewed CST-100 Starliner spacecraft as early as January 2027 on an engineering mission called...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Cyclones Spinning in Opposite Directions",
+      "link": "https://www.nasa.gov/image-article/cyclones-spinning-in-opposite-directions/",
+      "published": "2026-12-14T19:08:48.000Z",
+      "snippet": "The VIIRS (Visible Infrared Imaging Radiometer Suite) on the NOAA-20 satellite captured this image on December 10, 2026. In it, two tropical cyclones churned side by side as near-mirror images over the Indian Ocean.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Scientists Say: Habitat",
       "link": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
@@ -17,54 +49,6 @@
       "snippet": "Scientists engineered roses to make blue pigments. But it took colorless helper molecules to finally get blue blooms.",
       "summary": null,
       "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 December 14 – Wings of the Seagull Nebula",
-      "link": "https://science.nasa.gov/image-article/apod/apod-2026-december-14-wings-of-the-seagull-nebula/",
-      "published": "2026-12-14T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 14 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Record Heat in California’s Coastal Waters",
-      "link": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "published": "2026-12-14T05:01:00.000Z",
-      "snippet": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Kazakhstan Joins Artemis Accords as NASA Reaches Record Signing Year",
-      "link": "https://www.nasa.gov/news-release/kazakhstan-joins-artemis-accords-as-nasa-reaches-record-signing-year/",
-      "published": "2026-12-13T16:59:26.000Z",
-      "snippet": "The Republic of Kazakhstan became the 79th signatory to the Artemis Accords Sunday, expanding the coalition of like-minded nations working alongside the United States to advance safe and transparent space exploration. This signature brought the number of...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 13 – Geminid Meteors over MAGIC Telescopes",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-13-geminid-meteors-over-magic-telescopes/",
-      "published": "2026-12-13T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 13 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 12 – Phaethon’s Brood",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-12-phaethons-brood/",
-      "published": "2026-12-12T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 12 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Historical Wind Tunnel Gallery",
-      "link": "https://www.nasa.gov/aeronautics/aeronautics-stem/bga/historical-wind-tunnel-gallery/",
-      "published": "2026-12-11T19:22:28.000Z",
-      "snippet": "BEGINNER’S GUIDE TO AERONAUTICS As an additional feature for the Beginner’s Guide to Wind Tunnels, we are including a gallery of photographs of wind tunnels. These are historical photographs of wind tunnels currently used by NASA.",
-      "summary": null,
-      "source": "Space"
     },
     {
       "title": "A choir of ancient insects filled Jurassic rainforests with song",
@@ -83,20 +67,36 @@
       "source": "Science"
     },
     {
-      "title": "Is the Southwest’s megadrought here to stay?",
-      "link": "https://www.snexplores.org/article/us-southwest-megadrought-climate",
-      "published": "2026-12-10T11:30:00.000Z",
-      "snippet": "After experiencing a historic drought lasting more than a quarter century, this vast region might face a long stretch of even drier years ahead.",
+      "title": "How to make a space mobile",
+      "link": "https://www.natgeokids.com/uk/kids-club/cool-kids/general-kids-club/make-a-space-mobile/",
+      "published": "2026-10-10T07:59:47.000Z",
+      "snippet": "Are you a budding young space cadet? Love learning about our amazing galaxy?",
       "summary": null,
-      "source": "Science"
+      "source": "Science for kids"
     },
     {
-      "title": "Watch these tiny snakes cartwheel to escape danger",
-      "link": "https://www.snexplores.org/article/video-tiny-snakes-cartwheel",
-      "published": "2026-12-09T11:30:00.000Z",
-      "snippet": "New videos offer a closer look at a rare escape behavior in some small Southeast Asian snakes.",
+      "title": "15 fascinating facts about Sir David Attenborough",
+      "link": "https://www.natgeokids.com/uk/discover/science/nature/david-attenborough-facts/",
+      "published": "2026-04-26T08:00:53.000Z",
+      "snippet": "On 8 May 2026, Britain’s fave naturalist, Sir David Attenborough, turned 100! David Attenborough facts Sir David pictured with a young King Charles III (then Prince Charles!",
       "summary": null,
-      "source": "Science"
+      "source": "Science for kids"
+    },
+    {
+      "title": "Dr. Biruté Galdikas interview!",
+      "link": "https://www.natgeokids.com/uk/discover/science/nature/birute-galdikas-interview/",
+      "published": "2026-04-20T15:47:52.000Z",
+      "snippet": "Meet Dr. Biruté Galdikas!",
+      "summary": null,
+      "source": "Science for kids"
+    },
+    {
+      "title": "How to save the planet: a kids' guide!",
+      "link": "https://www.natgeokids.com/uk/discover/science/nature/how-to-save-the-planet/",
+      "published": "2026-04-10T10:56:43.000Z",
+      "snippet": "Here at National Geographic Kids, we know how much our readers want to make a positive difference to our world! So, read on to find out how to save the planet… 1.",
+      "summary": null,
+      "source": "Science for kids"
     }
   ]
 }
