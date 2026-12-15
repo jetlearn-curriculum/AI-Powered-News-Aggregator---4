@@ -9,8 +9,11 @@
     {
       "name": "Space",
       "feedUrl": "https://www.nasa.gov/news-release/feed/"
+    },
+    {
+      "name": "Science for kids",
+      "feedUrl": "https://www.natgeokids.com/uk/category/discover/science/rss"
     }
-    
   ],
   "maxArticles": 12,
   "maxAiRequestsPerHour": 10,
