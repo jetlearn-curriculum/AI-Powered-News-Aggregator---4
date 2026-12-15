@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-15T08:51:42.045Z",
+  "updatedAt": "2026-12-15T12:02:55.260Z",
   "articles": [
+    {
+      "title": "A newfound compound may fight a deadly brain-eating amoeba",
+      "link": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
+      "published": "2026-12-15T11:30:00.000Z",
+      "snippet": "A molecule from deep-sea bacteria slowed the amoeba’s growth in lab tests, raising hope for a new treatment.",
+      "summary": null,
+      "source": "Science"
+    },
+    {
+      "title": "This teen measured potentially harmful chemicals in menstrual pads",
+      "link": "https://www.snexplores.org/article/phthalates-chemicals-menstrual-pads",
+      "published": "2026-12-15T11:30:00.000Z",
+      "snippet": "Drugstore brand pads contain more hormone-disrupting phthalates than organic pads, her experiment showed.",
+      "summary": null,
+      "source": "Science"
+    },
     {
       "title": "APOD: 2026 December 15 – Filaments on the Rotating Sun",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-15-filaments-on-the-rotating-sun/",
@@ -47,22 +63,6 @@
       "link": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
       "published": "2026-12-14T11:30:00.000Z",
       "snippet": "Scientists engineered roses to make blue pigments. But it took colorless helper molecules to finally get blue blooms.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "A choir of ancient insects filled Jurassic rainforests with song",
-      "link": "https://www.snexplores.org/article/ancient-jurassic-sound-insect-songs",
-      "published": "2026-12-11T11:30:00.000Z",
-      "snippet": "Sound-making structures on preserved wings reveal the ancient insects’ mating calls. This allowed scientists to re-create part of a Jurassic soundscape.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "How one writer explored what brain rot does to us",
-      "link": "https://www.snexplores.org/article/writer-explored-what-brain-rot-does",
-      "published": "2026-12-10T11:30:00.000Z",
-      "snippet": "Kathryn Hulick’s award-winning writing on tech and AI aims to help people build a healthy relationship with their devices.",
       "summary": null,
       "source": "Science"
     },
