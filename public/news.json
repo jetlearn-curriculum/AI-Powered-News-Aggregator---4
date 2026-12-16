@@ -1,38 +1,46 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-16T05:58:57.985Z",
+  "updatedAt": "2026-12-16T17:20:06.905Z",
   "articles": [
     {
-      "title": "APOD: 2026 December 16 – LBN 777: the Baby Eagle Nebula",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-16-lbn-777-the-baby-eagle-nebula/",
-      "published": "2026-12-16T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 16 – LBN… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe...",
+      "title": "OSIRIS-APEX Sees Earth from a Distance",
+      "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
+      "published": "2026-12-16T16:45:01.000Z",
+      "snippet": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface.",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "Aqua Satellite Eyes Punjab Fires",
-      "link": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
-      "published": "2026-12-16T05:01:00.000Z",
-      "snippet": "The aging satellite’s changing orbit provided an unusual glimpse of late-afternoon crop fires in northern India.",
+      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
+      "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
+      "published": "2026-12-16T16:00:54.000Z",
+      "snippet": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound...",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "Making an Impact: Johnson Recognizes Fall 2026 Interns and Mentors",
-      "link": "https://www.nasa.gov/centers-and-facilities/johnson/making-an-impact-johnson-recognizes-fall-2026-interns-and-mentors/",
-      "published": "2026-12-16T00:30:35.000Z",
-      "snippet": "Through NASA’s Office of STEM Engagement, interns contribute to agency projects while learning from NASA mentors and gaining the technical skills and hands-on experience needed to pursue careers in space exploration. The JSC Intern Impact Award and...",
+      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
+      "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
+      "published": "2026-12-16T13:16:11.000Z",
+      "snippet": "What does a highly specialized plumber for rockets look like? Meet Micah Jones.",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "NASA Sets Coverage for Crew-13 Dragon Space Station Relocation",
-      "link": "https://www.nasa.gov/news-release/nasa-sets-coverage-for-crew-13-dragon-space-station-relocation/",
-      "published": "2026-12-15T18:21:41.000Z",
-      "snippet": "Editor’s note: This advisory was updated on Dec. 15, 2026, to correct the number of Dragon port relocations at the International Space Station.",
+      "title": "NASA’s Hubble Catches an Exploding Star",
+      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
+      "published": "2026-12-16T13:06:22.000Z",
+      "snippet": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
       "summary": null,
       "source": "Space"
+    },
+    {
+      "title": "This comedy professor teaches students to be funnier",
+      "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
+      "published": "2026-12-16T11:30:00.000Z",
+      "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
+      "summary": null,
+      "source": "Science"
     },
     {
       "title": "A newfound compound may fight a deadly brain-eating amoeba",
@@ -55,14 +63,6 @@
       "link": "https://www.snexplores.org/article/scientists-say-habitat-definition-pronunciation",
       "published": "2026-12-14T11:30:00.000Z",
       "snippet": "Think of an aquarium tank or a pet tarantula's terrarium as a humanmade habitat.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "A true blue rose finally exists",
-      "link": "https://www.snexplores.org/article/true-blue-rose-flower-genes",
-      "published": "2026-12-14T11:30:00.000Z",
-      "snippet": "Scientists engineered roses to make blue pigments. But it took colorless helper molecules to finally get blue blooms.",
       "summary": null,
       "source": "Science"
     },
