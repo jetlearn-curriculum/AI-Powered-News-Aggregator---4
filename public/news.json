@@ -1,36 +1,36 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-16T17:20:06.905Z",
+  "updatedAt": "2026-12-17T00:12:15.011Z",
   "articles": [
+    {
+      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
+      "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
+      "published": "2026-12-16T23:03:19.000Z",
+      "snippet": "Written by Margaret Deahn, Ph. D.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
+      "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
+      "published": "2026-12-16T21:08:26.000Z",
+      "snippet": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "EIC: BioSCape – Tracking Biodiversity Using NASA Satellites",
+      "link": "https://science.nasa.gov/svs/eic-bioscape-tracking-biodiversity-using-nasa-satellites/",
+      "published": "2026-12-16T18:53:01.000Z",
+      "snippet": "Adapted from Fishwater Films’ The Spectrum of Life for NASA’s Earth Information Center, this short documentary features NASA’s BioSCape campaign. BioSCape is NASA’s first biodiversity airborne campaign in South Africa focused on local biodiversity, how...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "OSIRIS-APEX Sees Earth from a Distance",
       "link": "https://www.nasa.gov/image-article/osiris-apex-sees-earth-from-a-distance/",
       "published": "2026-12-16T16:45:01.000Z",
       "snippet": "NASA’s OSIRIS-APEX imaged Earth on Sept. 23, 2025, as it passed about 2,100 miles above the planet’s surface.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Distant View of Earth’s Shining Oceans Aids NASA Habitable World Hunt",
-      "link": "https://science.nasa.gov/missions/osiris-apex/distant-view-of-earths-shining-oceans-aids-nasa-habitable-world-hunt/",
-      "published": "2026-12-16T16:00:54.000Z",
-      "snippet": "Scientists looking for signs of habitability on distant planets may be able to find extraterrestrial oceans by spotting light reflected off their liquid surfaces. Researchers tested the technique by turning the robotic gaze of NASA’s asteroid-bound...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Contractor to Civil Servant: NASA Welcomes Micah Jones",
-      "link": "https://www.nasa.gov/centers-and-facilities/stennis/contractor-to-civil-servant-micah-jones/",
-      "published": "2026-12-16T13:16:11.000Z",
-      "snippet": "What does a highly specialized plumber for rockets look like? Meet Micah Jones.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Hubble Catches an Exploding Star",
-      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-catches-an-exploding-star/",
-      "published": "2026-12-16T13:06:22.000Z",
-      "snippet": "This Hubble image builds on one of the mission’s defining scientific legacies: measuring the expansion rate of the universe, or the Hubble Constant.",
       "summary": null,
       "source": "Space"
     },
