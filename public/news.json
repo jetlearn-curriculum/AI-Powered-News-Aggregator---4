@@ -1,7 +1,31 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-17T13:16:12.500Z",
+  "updatedAt": "2026-12-17T19:46:24.662Z",
   "articles": [
+    {
+      "title": "Northern Coalsack Nebula",
+      "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
+      "published": "2026-12-17T17:13:58.000Z",
+      "snippet": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
+      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
+      "published": "2026-12-17T16:52:46.000Z",
+      "snippet": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "A planet beyond our solar system may glow like Earth’s northern lights",
+      "link": "https://www.snexplores.org/article/radio-waves-exoplanet-aurora-glow",
+      "published": "2026-12-17T14:58:43.000Z",
+      "snippet": "Radio waves from the distant gas giant may hint at its auroral glow — and the superstrong magnetic field behind it.",
+      "summary": null,
+      "source": "Science"
+    },
     {
       "title": "Experiment: Which materials block a Wi-Fi signal?",
       "link": "https://www.snexplores.org/article/materials-block-wi-fi-signal",
@@ -27,22 +51,6 @@
       "source": "Space"
     },
     {
-      "title": "Perseverance Update: Thirty Scientists, Two Maps, One Crater Rim",
-      "link": "https://science.nasa.gov/blog/perseverance-update-thirty-scientists-two-maps-one-crater-rim/",
-      "published": "2026-12-16T23:03:19.000Z",
-      "snippet": "Written by Margaret Deahn, Ph. D.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Roman Space Telescope Unveils Its First Images Next Week – And You Can Claim a Pixel!",
-      "link": "https://science.nasa.gov/svs/nasas-roman-space-telescope-unveils-its-first-images-next-week-and-you-can-claim-a-pixel/",
-      "published": "2026-12-16T21:08:26.000Z",
-      "snippet": "Quick Summary: Click here for Roman’s FIRST IMAGES!! Extraordinary new views: With its expansive field of view, Roman’s new views are revealing the cosmos in breathtaking, never-before-seen panoramic detail.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
       "title": "This comedy professor teaches students to be funnier",
       "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
       "published": "2026-12-16T11:30:00.000Z",
@@ -55,14 +63,6 @@
       "link": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
       "published": "2026-12-15T11:30:00.000Z",
       "snippet": "A molecule from deep-sea bacteria slowed the amoeba’s growth in lab tests, raising hope for a new treatment.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "This teen measured potentially harmful chemicals in menstrual pads",
-      "link": "https://www.snexplores.org/article/phthalates-chemicals-menstrual-pads",
-      "published": "2026-12-15T11:30:00.000Z",
-      "snippet": "Drugstore brand pads contain more hormone-disrupting phthalates than organic pads, her experiment showed.",
       "summary": null,
       "source": "Science"
     },
