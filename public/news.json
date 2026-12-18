@@ -1,38 +1,46 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-18T09:43:46.668Z",
+  "updatedAt": "2026-12-18T17:44:15.305Z",
   "articles": [
     {
-      "title": "Perseverance Update: The Martian Graffiti Artist",
-      "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
-      "published": "2026-12-18T06:12:30.000Z",
-      "snippet": "Written by Alex Jones, Ph. D.",
+      "title": "Space Station Festivities",
+      "link": "https://www.nasa.gov/image-article/space-station-festivities/",
+      "published": "2026-12-18T17:10:13.000Z",
+      "snippet": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station's Unity module on Dec. 14, 2026. Image credit: NASA",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
-      "published": "2026-12-18T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
+      "title": "EIC: Earth Science Technology Office",
+      "link": "https://science.nasa.gov/svs/eic-earth-science-technology-office/",
+      "published": "2026-12-18T16:00:00.000Z",
+      "snippet": "The Earth Science Technology Office (ESTO) is a NASA program within the Earth Science Division (ESD) investing in technologies to advance our understanding of Earth’s natural systems. Through an open, competitive solicitation process, ESTO provides grants...",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "A Gold View of the Blue Planet",
-      "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-      "published": "2026-12-18T05:01:00.000Z",
-      "snippet": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+      "title": "NASA Announces New Awards for 11 Innovative Aerospace Concepts",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/nasa-announces-new-awards-for-11-innovative-aerospace-concepts/",
+      "published": "2026-12-18T15:42:24.000Z",
+      "snippet": "NASA’s Innovative Advanced Concepts program (NIAC) has selected 11 awardees for continued support of research projects with the potential to lead to breakthroughs ranging from radiation-protection therapy for astronauts on deep space missions to hopping...",
       "summary": null,
       "source": "Space"
     },
     {
-      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
-      "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
-      "published": "2026-12-17T23:11:51.000Z",
-      "snippet": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a. m.",
+      "title": "Venus Atmosphere and Cloud Particle Sample Return for Astrobiology",
+      "link": "https://www.nasa.gov/directorates/stmd/niac/niac-studies/venus-atmosphere-and-cloud-particle-sample-return-for-astrobiology-2/",
+      "published": "2026-12-18T15:27:54.000Z",
+      "snippet": "Christopher CarrGeorgia Tech Research Corporation Background and Motivation Venus is a natural laboratory for chemistry we can study nowhere else, with direct relevance to astrobiology and exoplanets. Its clouds are dominated by concentrated sulfuric acid,...",
       "summary": null,
       "source": "Space"
+    },
+    {
+      "title": "Math’s biggest mystery appears solved — with some help from AI",
+      "link": "https://www.snexplores.org/article/ai-solved-riemann-proof-math-mystery",
+      "published": "2026-12-18T11:30:00.000Z",
+      "snippet": "The proof apparently settles math's 167-year-old Riemann hypothesis, which is related to prime numbers.",
+      "summary": null,
+      "source": "Science"
     },
     {
       "title": "A planet beyond our solar system may glow like Earth’s northern lights",
@@ -55,14 +63,6 @@
       "link": "https://www.snexplores.org/article/comedy-professor-teach-funny-humor",
       "published": "2026-12-16T11:30:00.000Z",
       "snippet": "Anne Libera helps students learn to build focus, listening and response skills as a group through improv and comedy.",
-      "summary": null,
-      "source": "Science"
-    },
-    {
-      "title": "A newfound compound may fight a deadly brain-eating amoeba",
-      "link": "https://www.snexplores.org/article/compound-fight-brain-eating-amoeba",
-      "published": "2026-12-15T11:30:00.000Z",
-      "snippet": "A molecule from deep-sea bacteria slowed the amoeba’s growth in lab tests, raising hope for a new treatment.",
       "summary": null,
       "source": "Science"
     },
