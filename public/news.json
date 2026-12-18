@@ -1,36 +1,36 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-18T00:41:12.581Z",
+  "updatedAt": "2026-12-18T09:43:46.668Z",
   "articles": [
+    {
+      "title": "Perseverance Update: The Martian Graffiti Artist",
+      "link": "https://science.nasa.gov/blog/perseverance-update-the-martian-graffiti-artist/",
+      "published": "2026-12-18T06:12:30.000Z",
+      "snippet": "Written by Alex Jones, Ph. D.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "APOD: 2026 December 18 – Candidate GRB Lens Pair",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-18-candidate-grb-lens-pair/",
+      "published": "2026-12-18T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 18 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "A Gold View of the Blue Planet",
+      "link": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+      "published": "2026-12-18T05:01:00.000Z",
+      "snippet": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
       "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
       "published": "2026-12-17T23:11:51.000Z",
       "snippet": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a. m.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
-      "published": "2026-12-17T22:05:52.000Z",
-      "snippet": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Northern Coalsack Nebula",
-      "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
-      "published": "2026-12-17T17:13:58.000Z",
-      "snippet": "This new image from the NASA/ESA Hubble Space Telescope, released Dec. 15, 2026, features a rarely seen site of star formation.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA Updates Exploration Architecture to Align with Space Policy",
-      "link": "https://www.nasa.gov/general/nasa-updates-exploration-architecture-to-align-with-space-policy/",
-      "published": "2026-12-17T16:52:46.000Z",
-      "snippet": "NASA released key documents Thursdaythat align NASA’s human exploration architecture with National Space Policy priorities. The documents signal a need to industry, international partners, and academia for research, technology, and capability investments...",
       "summary": null,
       "source": "Space"
     },
