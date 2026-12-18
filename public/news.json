@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-17T19:46:24.662Z",
+  "updatedAt": "2026-12-18T00:41:12.581Z",
   "articles": [
+    {
+      "title": "NASA Leaders, Gene Kranz to Discuss Moon Base Mission Control",
+      "link": "https://www.nasa.gov/news-release/nasa-leaders-gene-kranz-to-discuss-moon-base-mission-control/",
+      "published": "2026-12-17T23:11:51.000Z",
+      "snippet": "During a fireside chat, NASA will share the vision to support the agency’s Moon Base and Artemis Programs at 10:30 a. m.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Curiosity Blog, Sols 5097–5103: Flaky Layers and a Sprinkling of Dark Pebbles",
+      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5097-5103-flaky-layers-and-a-sprinkling-of-dark-pebbles/",
+      "published": "2026-12-17T22:05:52.000Z",
+      "snippet": "Written by Lucy Lim, Planetary Scientist at NASA’s Goddard Space Flight Center Earth planning date: Friday, Dec. 11, 2026 This week we had to say goodbye to one of Curiosity’s longtime data relay partners, the Mars Odyssey orbiter.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Northern Coalsack Nebula",
       "link": "https://www.nasa.gov/image-article/northern-coalsack-nebula/",
@@ -33,22 +49,6 @@
       "snippet": "Spotty Wi-Fi can be a big pain. Try testing different materials to see if they block internet connectivity.",
       "summary": null,
       "source": "Science"
-    },
-    {
-      "title": "APOD: 2026 December 17 – Geminids Between Winter Walnut Trees",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-17-geminids-between-winter-walnut-trees/",
-      "published": "2026-12-17T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 17 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Terra’s Parting Shot",
-      "link": "https://science.nasa.gov/earth/earth-observatory/terras-parting-shot/",
-      "published": "2026-12-17T05:00:00.000Z",
-      "snippet": "The NASA satellite imaged the Mississippi River Delta one last time, concluding nearly 27 years of observing Earth’s land, oceans, and atmosphere.",
-      "summary": null,
-      "source": "Space"
     },
     {
       "title": "This comedy professor teaches students to be funnier",
