@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-18T22:04:50.034Z",
+  "updatedAt": "2026-12-19T05:21:14.431Z",
   "articles": [
+    {
+      "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
+      "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
+      "published": "2026-12-19T03:21:02.000Z",
+      "snippet": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
+      "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
+      "published": "2026-12-18T23:22:21.000Z",
+      "snippet": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA-Supported Mission to Test Cryogenic Propellant Technologies",
       "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
@@ -15,22 +31,6 @@
       "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
       "published": "2026-12-18T19:22:10.000Z",
       "snippet": "In a first for U. S.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Space Station Festivities",
-      "link": "https://www.nasa.gov/image-article/space-station-festivities/",
-      "published": "2026-12-18T17:10:13.000Z",
-      "snippet": "NASA astronauts Jessica Watkins and Luke Delaney, CSA (Canadian Space Agency) astronaut Joshua Kutryk, and NASA astronaut Anil Menon pose for a festive holiday portrait aboard the International Space Station's Unity module on Dec. 14, 2026. Image credit: NASA",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Dragonfly Gears Up to Probe Titan, Element by Element",
-      "link": "https://science.nasa.gov/directorates/smd/nasas-dragonfly-gears-up-to-probe-titan-element-by-element/",
-      "published": "2026-12-18T16:56:28.000Z",
-      "snippet": "Science instruments for NASA’s Dragonfly continue to arrive at the Johns Hopkins Applied Physics Laboratory (APL), where the rotorcraft is being assembled for its trip to Saturn’s haze-covered moon, Titan. The latest instrument, the Dragonfly Gamma-ray...",
       "summary": null,
       "source": "Space"
     },
