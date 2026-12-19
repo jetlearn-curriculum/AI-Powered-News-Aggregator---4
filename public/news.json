@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-19T05:21:14.431Z",
+  "updatedAt": "2026-12-19T12:20:43.249Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 19 – Pinhole Panorama Solargraph",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-19-pinhole-panorama-solargraph/",
+      "published": "2026-12-19T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 19 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data",
       "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
@@ -23,14 +31,6 @@
       "link": "https://www.nasa.gov/directorates/rtmd/nasa-supported-mission-to-test-cryogenic-propellant-technologies/",
       "published": "2026-12-18T20:21:49.000Z",
       "snippet": "An upcoming launch from New Zealand will carry a NASA-supported payload designed to advance the propulsion technologies needed for deep space exploration. Known as the Liquid Oxygen Flight Demonstration (LOXSAT), the payload will test multiple cryogenic,...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA Takes Quantum Communications to Skies",
-      "link": "https://www.nasa.gov/aeronautics/quantum-communications-first/",
-      "published": "2026-12-18T19:22:10.000Z",
-      "snippet": "In a first for U. S.",
       "summary": null,
       "source": "Space"
     },
