@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-21T00:25:48.963Z",
+  "updatedAt": "2026-12-21T10:43:58.756Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 21 – NGC 1365: The Great Barred Spiral Galaxy",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-21-ngc-1365-the-great-barred-spiral-galaxy/",
+      "published": "2026-12-21T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 21 – NGC… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 20 – Solstice: A Year of California Sunsets",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-20-solstice-a-year-of-california-sunsets/",
@@ -23,14 +31,6 @@
       "link": "https://www.nasa.gov/directorates/armd/aavp/armd-aavp-rvlt/tilt-wing-test-rig-test-1-twtr1-performance-data/",
       "published": "2026-12-19T03:21:02.000Z",
       "snippet": "Tilt-Wing Test Rig Test 1 (TWTR1) Performance Data The development of a fleet of new aircraft that target the Advanced Air Mobility market is challenging from many perspectives. One of these challenges is that the existing design tools are not fully...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Space Technology Early Stage Innovations Smallsat Technology Partnerships Released",
-      "link": "https://www.nasa.gov/directorates/stmd/small-spacecraft-technology-program/early-stage-innovations-smallsat-technology-partnerships/",
-      "published": "2026-12-18T23:22:21.000Z",
-      "snippet": "The National Aeronautics and Space Administration (NASA) Headquarters has released the solicitation Early Stage Innovations – SmallSat Technology Partnerships (ESI26-STP), as an appendix to the Research and Technology Mission Directorate (RTMD) umbrella...",
       "summary": null,
       "source": "Space"
     },
