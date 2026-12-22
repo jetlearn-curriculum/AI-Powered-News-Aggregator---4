@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-22T10:22:38.851Z",
+  "updatedAt": "2026-12-22T19:24:10.368Z",
   "articles": [
+    {
+      "title": "Space Out in the Large Magellanic Cloud",
+      "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
+      "published": "2026-12-22T15:57:10.000Z",
+      "snippet": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
@@ -23,14 +31,6 @@
       "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
       "published": "2026-12-21T22:06:50.000Z",
       "snippet": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA 'Moon Joy' Exhibit Shares Artemis II with Orlando Travelers",
-      "link": "https://www.nasa.gov/news-release/nasa-moon-joy-exhibit-shares-artemis-ii-with-orlando-travelers/",
-      "published": "2026-12-21T21:27:20.000Z",
-      "snippet": "Visitors to Orlando International Airport in Florida can experience the Moon through the eyes of the Artemis II astronauts in “Moon Joy,” a new NASA photography exhibit featuring images selected by the crew and accompanied by their personal reflections....",
       "summary": null,
       "source": "Space"
     },
