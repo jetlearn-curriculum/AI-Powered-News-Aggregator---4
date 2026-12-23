@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-23T01:26:56.011Z",
+  "updatedAt": "2026-12-23T10:14:09.750Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 23 – The Missing Corpse in SNR G156.2+5.7",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-23-the-missing-corpse-in-snr-g156-25-7/",
+      "published": "2026-12-23T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 23 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
       "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
@@ -23,14 +31,6 @@
       "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
       "published": "2026-12-22T20:29:55.000Z",
       "snippet": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Space Out in the Large Magellanic Cloud",
-      "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
-      "published": "2026-12-22T15:57:10.000Z",
-      "snippet": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall...",
       "summary": null,
       "source": "Space"
     },
