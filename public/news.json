@@ -1,36 +1,36 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-22T19:24:10.368Z",
+  "updatedAt": "2026-12-23T01:26:56.011Z",
   "articles": [
+    {
+      "title": "NASA Sets Artemis III Short Stack Rollout, Tanking Test Coverage",
+      "link": "https://www.nasa.gov/news-release/nasa-sets-artemis-iii-short-stack-rollout-tanking-test-coverage/",
+      "published": "2026-12-22T22:28:49.000Z",
+      "snippet": "NASA is preparing for another step toward the Artemis III mission as its SLS (Space Launch System) rocket rolls to Launch Pad 39B to undergo a tanking test at the agency’s Kennedy Space Center in Florida. The agency is targeting no earlier than 6 a.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA to Cover US Spacewalks to Fix Thermal Issue, Replace Pump Module",
+      "link": "https://www.nasa.gov/news-release/nasa-to-cover-us-spacewalks-to-fix-thermal-issue-replace-pump-module/",
+      "published": "2026-12-22T21:57:06.000Z",
+      "snippet": "Editor’s note: This advisory was updated on Dec. 22, 2026, to reflect the latest coverage and U.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA’s Golden Age: Historic 2026, From Moon to Mars",
+      "link": "https://www.nasa.gov/news-release/nasas-golden-age-historic-2026-from-moon-to-mars/",
+      "published": "2026-12-22T20:29:55.000Z",
+      "snippet": "2026 was a historic year for NASA. Sending astronauts around the Moon for the first time in more than 50 years and bringing them home safely during the Artemis II mission was just the beginning.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Space Out in the Large Magellanic Cloud",
       "link": "https://www.nasa.gov/image-article/space-out-in-the-large-magellanic-cloud/",
       "published": "2026-12-22T15:57:10.000Z",
       "snippet": "The Large Magellanic Cloud (LMC) sparkles with stars in this image captured by NASA’s Nancy Grace Roman Space Telescope and released December 2026. The LMC, a satellite galaxy of our Milky Way, is so large and near that it spans a sky area twice as tall...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 22 – Stars Dance and Sing with Gaia",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-22-stars-dance-and-sing-with-gaia/",
-      "published": "2026-12-22T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 22 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Curiosity Blog, Sols 5104-5110: Imaging Sedimentological Features at ‘Valle Grande’",
-      "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5104-5110-imaging-sedimentological-features-at-valle-grande/",
-      "published": "2026-12-21T23:43:48.000Z",
-      "snippet": "Written by Benjamin Tutolo, Professor, University of Calgary Earth planning date: Friday, Dec. 18, 2026 This week, we continued our climb up the “Valle Grande” feature in our continued quest for discovery in Gale crater.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA Awards Contracts to Expand Moon Base Development",
-      "link": "https://www.nasa.gov/news-release/nasa-awards-contracts-to-expand-moon-base-development/",
-      "published": "2026-12-21T22:06:50.000Z",
-      "snippet": "NASA awarded Voyager Technologies a contract to deliver NASA’s LID-1 (Lunar Infrastructure Demonstration-1) payload developed by Northrop Grumman to the lunar South Pole region as part of the first phase of Moon Base development. The contract, including...",
       "summary": null,
       "source": "Space"
     },
