@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-24T10:30:58.755Z",
+  "updatedAt": "2026-12-24T18:49:58.315Z",
   "articles": [
+    {
+      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
+      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
+      "published": "2026-12-24T10:00:00.000Z",
+      "snippet": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
@@ -23,14 +31,6 @@
       "link": "https://www.nasa.gov/missions/moonfall/nasas-moonfall-lunar-drones-taking-shape-at-jpl/",
       "published": "2026-12-23T17:00:09.000Z",
       "snippet": "Inspired by the pioneering flights made across the Red Planet’s skies by NASA’s Ingenuity Mars Helicopter, a mission to send a group of flying drones to the Moon’s South Pole region is moving forward at the agency’s Jet Propulsion Laboratory in Southern...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA's Curiosity Mars Rover Becomes Longest-Operating Surface Mission",
-      "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
-      "published": "2026-12-23T16:02:41.000Z",
-      "snippet": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or...",
       "summary": null,
       "source": "Space"
     },
