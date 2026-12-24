@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-24T01:30:32.195Z",
+  "updatedAt": "2026-12-24T10:30:58.755Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 24 – A Christmas Tree Star Cluster in X-Rays",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-24-a-christmas-tree-star-cluster-in-x-rays/",
+      "published": "2026-12-24T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 24 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Curiosity Blog, Sols 5111-5124: Rover-Joyed This Holiday Season on Mars",
       "link": "https://science.nasa.gov/blog/curiosity-blog-sols-5111-5124-rover-joyed-this-holiday-season-on-mars/",
@@ -23,14 +31,6 @@
       "link": "https://www.nasa.gov/missions/mars-science-laboratory/curiosity-rover/nasas-curiosity-mars-rover-becomes-longest-operating-surface-mission/",
       "published": "2026-12-23T16:02:41.000Z",
       "snippet": "On Wednesday, NASA’s Curiosity rover broke the record for the longest-operating mission on the Martian surface, and it took a selfie in anticipation of the milestone. Since landing in Gale Crater in 2012, the rover has operated for 5,112 Martian days, or...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Christmas in Low Earth Orbit",
-      "link": "https://www.nasa.gov/image-article/christmas-in-low-earth-orbit/",
-      "published": "2026-12-23T15:53:02.000Z",
-      "snippet": "NASA astronaut Anil Menon posted this image to X on Dec. 17, 2026, with the caption \" It's beginning to look a lot like Christmas in low Earth orbit….",
       "summary": null,
       "source": "Space"
     },
