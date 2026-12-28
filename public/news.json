@@ -1,36 +1,36 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-28T11:41:23.564Z",
+  "updatedAt": "2026-12-28T22:34:08.845Z",
   "articles": [
+    {
+      "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
+      "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
+      "published": "2026-12-28T20:58:44.000Z",
+      "snippet": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
+      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
+      "published": "2026-12-28T15:25:51.000Z",
+      "snippet": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Webb Telescope Brings Hidden Stars to Light",
+      "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
+      "published": "2026-12-28T15:13:01.000Z",
+      "snippet": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA's James Webb Space Telescope.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
       "published": "2026-12-28T05:05:00.000Z",
       "snippet": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Counting Down to 2027: Four",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
-      "published": "2026-12-28T05:01:00.000Z",
-      "snippet": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
-      "published": "2026-12-27T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 27:… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 26 – Starry Night by Jean-François Millet",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
-      "published": "2026-12-26T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
       "summary": null,
       "source": "Space"
     },
