@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-28T01:15:29.248Z",
+  "updatedAt": "2026-12-28T11:41:23.564Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
+      "published": "2026-12-28T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Counting Down to 2027: Four",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-four/",
+      "published": "2026-12-28T05:01:00.000Z",
+      "snippet": "The Bear River valley makes sharp bends and merges with tributaries to resemble the number “4” along the Utah–Wyoming border.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 27: Geminid Meteors over the Mangyu Waterfall",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-27-geminid-meteors-over-the-mangyu-waterfall/",
@@ -15,22 +31,6 @@
       "link": "https://science.nasa.gov/image-article/apod-2026-december-26-starry-night-by-jean-francois-millet/",
       "published": "2026-12-26T05:05:00.000Z",
       "snippet": "APOD Science APOD APOD: 2026 December 26 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 25 – Star Forming Region S106: The Celestial Snow Angel",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-25-star-forming-region-s106-the-celestial-snow-angel/",
-      "published": "2026-12-25T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 25 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Hubble Telescope Spots Host Star Stripping Planet’s Atmosphere",
-      "link": "https://science.nasa.gov/missions/hubble/nasas-hubble-telescope-spots-host-star-stripping-planets-atmosphere/",
-      "published": "2026-12-24T10:00:00.000Z",
-      "snippet": "Astronomers using Hubble found a planet whose atmosphere is being removed and funneled toward the star by the star’s magnetic field.",
       "summary": null,
       "source": "Space"
     },
