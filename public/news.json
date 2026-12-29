@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-29T07:16:18.051Z",
+  "updatedAt": "2026-12-29T17:20:09.088Z",
   "articles": [
+    {
+      "title": "Dramatic, Colorful Scene in Orion A",
+      "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
+      "published": "2026-12-29T15:23:02.000Z",
+      "snippet": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
@@ -23,14 +31,6 @@
       "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
       "published": "2026-12-28T20:58:44.000Z",
       "snippet": "NASA will head into 2027 with 40% of the world’s nations working with the agency through the Artemis Accords to advance transparent, peaceful, responsible, and safe space exploration. With this growth, about two-thirds of the countries that are parties to...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "From Acquisition to Applications: How the CSDA Program Evaluates Commercial Satellite Data",
-      "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
-      "published": "2026-12-28T15:25:51.000Z",
-      "snippet": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
       "summary": null,
       "source": "Space"
     },
