@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-28T22:34:08.845Z",
+  "updatedAt": "2026-12-29T07:16:18.051Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
+      "published": "2026-12-29T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Counting Down to 2027: Three",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
+      "published": "2026-12-29T05:00:00.000Z",
+      "snippet": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA, Artemis Accords Partners Build Momentum for Lunar Exploration",
       "link": "https://www.nasa.gov/organizations/oiir/artemis-accords/nasa-artemis-accords-partners-build-momentum-for-lunar-exploration/",
@@ -15,22 +31,6 @@
       "link": "https://science.nasa.gov/science-research/earth-science/from-acquisition-to-applications-how-the-csda-program-evaluates-commercial-satellite-data/",
       "published": "2026-12-28T15:25:51.000Z",
       "snippet": "CSDA’s Subject Matter Expert-led, evaluation process ensures that commercial satellite data are expertly assessed for accuracy and utility.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Webb Telescope Brings Hidden Stars to Light",
-      "link": "https://www.nasa.gov/image-article/webb-telescope-brings-hidden-stars-to-light/",
-      "published": "2026-12-28T15:13:01.000Z",
-      "snippet": "NGC 602, a star cluster in the Small Magellanic Cloud, is featured in this Dec. 18 image from NASA's James Webb Space Telescope.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 28 – Moon Corona, Halo, and Arcs over Manitoba",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-28-moon-corona-halo-and-arcs-over-manitoba/",
-      "published": "2026-12-28T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 28 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
       "summary": null,
       "source": "Space"
     },
