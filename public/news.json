@@ -1,7 +1,23 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-29T23:44:08.639Z",
+  "updatedAt": "2026-12-30T06:39:15.784Z",
   "articles": [
+    {
+      "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
+      "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
+      "published": "2026-12-30T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2026 December 30 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "Counting Down to 2027: Two",
+      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/",
+      "published": "2026-12-30T05:00:00.000Z",
+      "snippet": "A plume of sediment swirls into the shape of the number “2” in Lake Skadar on the Balkan Peninsula.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "NASA Awards Program Analysis, Support Services Contract",
       "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
@@ -15,22 +31,6 @@
       "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
       "published": "2026-12-29T15:23:02.000Z",
       "snippet": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 29 – The Rings and Moons of Uranus",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/",
-      "published": "2026-12-29T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 29 – The… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Counting Down to 2027: Three",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/",
-      "published": "2026-12-29T05:00:00.000Z",
-      "snippet": "The edge of Iceland’s Vatnajökull ice cap curves like the number “3” beside lava that erupted in 2014 and 2015.",
       "summary": null,
       "source": "Space"
     },
