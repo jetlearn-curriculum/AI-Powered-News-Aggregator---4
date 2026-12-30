@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-30T06:39:15.784Z",
+  "updatedAt": "2026-12-30T17:04:35.488Z",
   "articles": [
+    {
+      "title": "Snowy Chicago",
+      "link": "https://www.nasa.gov/image-article/snowy-chicago/",
+      "published": "2026-12-30T16:33:12.000Z",
+      "snippet": "A wintry landscape surrounds Chicago, Illinois, along the southern shoreline of Lake Michigan in this Dec. 16, 2026, photograph taken from the International Space Station as it orbited 259 miles above Earth.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 30 – Geminids Above the Road to a New Year",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/",
@@ -23,14 +31,6 @@
       "link": "https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/",
       "published": "2026-12-29T21:05:59.000Z",
       "snippet": "NASA has selected X3M Systems, LLC for the award of the Program Analysis and Control (PAAC) VI support services contract. The indefinite-delivery/indefinite-quantity basic contract with cost-plus-fixed-fee task orders has a minimum ordering value of $1...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Dramatic, Colorful Scene in Orion A",
-      "link": "https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/",
-      "published": "2026-12-29T15:23:02.000Z",
-      "snippet": "Orion A, a giant cloud of interstellar gas and dust, is featured in this image released on Dec. 16, 2026.",
       "summary": null,
       "source": "Space"
     },
