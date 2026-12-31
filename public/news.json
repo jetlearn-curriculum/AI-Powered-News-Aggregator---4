@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-31T17:16:42.791Z",
+  "updatedAt": "2026-12-31T23:40:16.878Z",
   "articles": [
+    {
+      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
+      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
+      "published": "2026-12-31T17:00:05.000Z",
+      "snippet": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "Artemis III SLS Short Stack Rolls Out",
       "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
@@ -23,14 +31,6 @@
       "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
       "published": "2026-12-31T05:00:00.000Z",
       "snippet": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "2026 NASA Engineering & Safety Center Honor Awards",
-      "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
-      "published": "2026-12-30T20:20:27.000Z",
-      "snippet": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
       "summary": null,
       "source": "Space"
     },
