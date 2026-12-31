@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-31T06:34:32.505Z",
+  "updatedAt": "2026-12-31T17:16:42.791Z",
   "articles": [
+    {
+      "title": "Artemis III SLS Short Stack Rolls Out",
+      "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
+      "published": "2026-12-31T15:38:20.000Z",
+      "snippet": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD: 2026 December 31 – A Year of Launches",
       "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
@@ -23,14 +31,6 @@
       "link": "https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/",
       "published": "2026-12-30T20:20:27.000Z",
       "snippet": "NESC Leadership Award Janelle L. Coutts In recognition of outstanding technical leadership directing chemical, materials, and thermal assessments to advance cross-agency collaboration and decision-making.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "NASA’s Artemis III Short Stack Tanking Test Countdown Explained",
-      "link": "https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/",
-      "published": "2026-12-30T19:21:39.000Z",
-      "snippet": "Before the Artemis III mission sends NASA astronauts Randy Bresnik, Andre Douglas, Frank Rubio and ESA (European Space Agency) astronaut Luca Parmitano to test a series of rendezvous and docking objectives in low Earth orbit with test versions of...",
       "summary": null,
       "source": "Space"
     },
