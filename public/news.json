@@ -1,36 +1,36 @@
 {
   "topic": "Science News",
-  "updatedAt": "2026-12-31T23:40:16.878Z",
+  "updatedAt": "2027-01-01T07:03:36.210Z",
   "articles": [
+    {
+      "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
+      "published": "2027-01-01T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD – 2027 January 1: An… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "2027 and Still Counting",
+      "link": "https://science.nasa.gov/earth/earth-observatory/2027-and-still-counting/",
+      "published": "2027-01-01T05:00:00.000Z",
+      "snippet": "Cyclones, rock, sediment, and snow spell out the new year, which brings a few milestone numbers of its own.",
+      "summary": null,
+      "source": "Space"
+    },
+    {
+      "title": "NASA Applauds President Trump Signing Bipartisan 2026 Authorization Act",
+      "link": "https://www.nasa.gov/news-release/nasa/",
+      "published": "2027-01-01T03:02:03.000Z",
+      "snippet": "On Dec. 30 President Donald J.",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "What’s Up: January 2027 Skywatching Tips from NASA",
       "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
       "published": "2026-12-31T17:00:05.000Z",
       "snippet": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Artemis III SLS Short Stack Rolls Out",
-      "link": "https://www.nasa.gov/image-article/artemis-iii-sls-short-stack-rolls-out/",
-      "published": "2026-12-31T15:38:20.000Z",
-      "snippet": "NASA’s Artemis III SLS (Space Launch System) rocket is seen in this Dec. 28, 2026, photo in its short stack configuration as it rolls out of the Vehicle Assembly Building to Launch Complex 39B at NASA’s Kennedy Space Center in Florida.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "APOD: 2026 December 31 – A Year of Launches",
-      "link": "https://science.nasa.gov/image-article/apod-2026-december-31-a-year-of-launches/",
-      "published": "2026-12-31T05:05:00.000Z",
-      "snippet": "APOD Science APOD APOD: 2026 December 31 – A… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "Counting Down to 2027: One",
-      "link": "https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-one/",
-      "published": "2026-12-31T05:00:00.000Z",
-      "snippet": "A long lenticular cloud over New Zealand’s South Island stretches into the shape of a “1.”",
       "summary": null,
       "source": "Space"
     },
