@@ -1,7 +1,15 @@
 {
   "topic": "Science News",
-  "updatedAt": "2027-01-01T23:47:03.678Z",
+  "updatedAt": "2027-01-02T06:33:51.916Z",
   "articles": [
+    {
+      "title": "APOD: 2027 January 2 – Galaxies in Space",
+      "link": "https://science.nasa.gov/image-article/apod-2027-january-2-galaxies-in-space/",
+      "published": "2027-01-02T05:05:00.000Z",
+      "snippet": "APOD Science APOD APOD: 2027 January 2 –… Today’s APOD Archive Submissions Search APOD Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is...",
+      "summary": null,
+      "source": "Space"
+    },
     {
       "title": "APOD – 2027 January 1: An Atlas of the Southern Summer Sky",
       "link": "https://science.nasa.gov/image-article/apod-2027-january-1-an-atlas-of-the-southern-summer-sky/",
@@ -23,14 +31,6 @@
       "link": "https://www.nasa.gov/news-release/nasa/",
       "published": "2027-01-01T03:02:03.000Z",
       "snippet": "On Dec. 30 President Donald J.",
-      "summary": null,
-      "source": "Space"
-    },
-    {
-      "title": "What’s Up: January 2027 Skywatching Tips from NASA",
-      "link": "https://science.nasa.gov/solar-system/skywatching/skywatching-tips/whats-up-january-2027-skywatching-tips-from-nasa/",
-      "published": "2026-12-31T17:00:05.000Z",
-      "snippet": "A Supermoon, a Meteor Shower, and a Comet Find Venus near the crescent Moon, catch the Quadrantid meteor shower, and explore two craters on the year’s closest full Moon. Then, look for comet Encke!",
       "summary": null,
       "source": "Space"
     },
